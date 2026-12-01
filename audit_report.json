@@ -1,13 +1,13 @@
 {
   "summary": {
-    "audited_at": "2026-11-30T11:20:47.521905+00:00",
+    "audited_at": "2026-12-01T18:57:02.081450+00:00",
     "total_kols": 122,
-    "included_kols": 83,
-    "quarantined_kols": 39,
-    "pass": 52,
-    "warn": 70,
+    "included_kols": 84,
+    "quarantined_kols": 38,
+    "pass": 53,
+    "warn": 69,
     "fail": 0,
-    "total_items": 249,
+    "total_items": 252,
     "mock_items": 0,
     "altered_titles": 0,
     "pool_titles": 0,
@@ -30,7 +30,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Is This A Slumlord? 🤔"
+        "RSS 有效，最新标题: It’s Over…I’m Finally Selling My House"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -49,7 +49,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: The New Monetary Order"
+        "RSS 有效，最新标题: It's The Inflation or Deflation Path"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -68,7 +68,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 3 Things to Avoid If You Want to Be Rich"
+        "RSS 有效，最新标题: What are REITs Exactly?"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -87,7 +87,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: What's Going On With Markets?"
+        "RSS 有效，最新标题: Let's Talk About the Tech Sell-Off"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -125,7 +125,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: The Bank Failure was MUCH WORSE than Tho"
+        "RSS 有效，最新标题: The First Domino *JUST* Fell."
       ],
       "issues": [],
       "verdict": "PASS"
@@ -137,14 +137,17 @@
       "fans": "51W+",
       "channel_id": "UCbta0n8i6Rljh0obO7HzG9A",
       "configured_active": true,
-      "included": false,
+      "included": true,
       "mock_items": 0,
       "altered_titles": 0,
       "pool_titles": 0,
-      "total_items": 0,
-      "online": [],
+      "total_items": 3,
+      "online": [
+        "在线验证：频道页身份一致",
+        "RSS 有效，最新标题: Investing Is About To Change Forever"
+      ],
       "issues": [],
-      "verdict": "WARN"
+      "verdict": "PASS"
     },
     {
       "id": 8,
@@ -160,7 +163,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Value Investing Works, But Some Will Get"
+        "RSS 有效，最新标题: The FMC (NYSE:FMC) Tessenderlo (EBR: TES"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -198,7 +201,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Biggest Move since 2000‼️"
+        "RSS 有效，最新标题: The Next huge Move is Coming‼️"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -261,7 +264,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: “It’s just a skit”… tell that to the eld"
+        "RSS 有效，最新标题: Ever find something in your cart you did"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -280,7 +283,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: The Biggest Change To The Stock Market I"
+        "RSS 有效，最新标题: Watch This Before You Invest In Trump's "
       ],
       "issues": [],
       "verdict": "PASS"
@@ -318,7 +321,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: How to Claim Your FREE Shares of SpaceX "
+        "RSS 有效，最新标题: The Housing Market Is Now In Serious Tro"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -337,7 +340,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: The World's Most Powerful Banker Warned "
+        "RSS 有效，最新标题: $1,000 in Berkshire Became $61 Million. "
       ],
       "issues": [],
       "verdict": "PASS"
@@ -402,7 +405,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Anthropic Stock Analysis In 6 Minutes (A"
+        "RSS 有效，最新标题: Why Micron Isn't Cheap At 3x Earnings (M"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -421,7 +424,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 下周美股：反弹盛宴还能持续多久？市场迎来三重大考！"
+        "RSS 有效，最新标题: Anthropic的双面游戏！看懂盛宴背后的真正博弈...！"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -440,7 +443,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美股：洗盘是否结束了？【2026-11-27】"
+        "RSS 有效，最新标题: 美股眼看又V了。【2026-11-30】"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -459,7 +462,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 🔴【每日要聞】中國終於救市了！英偉達停止出貨，東南亞爆發算力危機，中國AI還能行"
+        "RSS 有效，最新标题: 🔴【每日要聞】民主黨開始對付馬斯克，Spacex將遇政治風險！美國又有銀行倒閉，"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -776,7 +779,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: ETF Fees Explained: Why 0.07% vs 0.14% B"
+        "RSS 有效，最新标题: Is Now a Good Time to Buy UK Government "
       ],
       "issues": [],
       "verdict": "PASS"
@@ -822,7 +825,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Let’s talk about inclusivity on today’s "
+        "RSS 有效，最新标题: I’m Completely Drowning Financially. Non"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1061,7 +1064,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 【開市Talk】唔夠力 逃生門開啟 23847好大阻力｜華虹未脫危險期｜睇淡比例"
+        "RSS 有效，最新标题: 【星級輪證】港股有機會追落後 部署騰訊好倉"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1080,7 +1083,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 陈丹青炸裂发言：愚民教育的最高境界就是民众开始自己愚！ #中国 #中国经济 #时"
+        "RSS 有效，最新标题: 中国高校突然全面严查翻墙，124款VPN被列入黑名单，官方到底在害怕什么？网友分"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1099,7 +1102,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 內地追稅、美國加息、私宅大增 2027港樓彈唔起？｜信報｜now財經台｜香港樓市"
+        "RSS 有效，最新标题: 由業主到法團成員 黑幫圍標精密操作｜信報區景連專欄｜逃出中環｜樓宇維修｜圍標集團"
       ],
       "issues": [
         {
@@ -1124,7 +1127,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 加息係一場保衛美元的金融棋局？施永青拆解背後算盤｜股壇C見（Part 2/2）｜"
+        "RSS 有效，最新标题: Fresh Grad連入場券都冇？初階職位少20%，競爭多56％！人力資源專家給"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1143,7 +1146,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 【丘紫薇】黃仁勳歸位NVDA仍遭圍堵！12月有冇聖誕升市？SpaceX搶太空算力"
+        "RSS 有效，最新标题: 聶振邦聶sir直擊市況︱料12月加息　美股點走？馬斯克企業帝國整合要追？炒萬億資"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1178,7 +1181,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 【繼續開市 - 師傅講港股】2026年11月30日 星期一｜阿爺出招有反應 中港"
+        "RSS 有效，最新标题: 【開市直擊】2026-12-01 星期二｜ 胡孟青 尹德政"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1197,7 +1200,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 《对话·创新中国行》 20261129 一杯牛奶的健康之旅 |  财经风云"
+        "RSS 有效，最新标题: 《央视财经评论》 20261201 中国—东盟自贸区建设焕新升级 |  财经风云"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1216,7 +1219,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美股 盘中V起来，发生了什么！多空不对称改善，后市看法！SOXX第一和第二目标位"
+        "RSS 有效，最新标题: 美股 标普大概率见底了吗？投行新点位！对冲基金下场温和试盘！NVDA、AMD、G"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1289,7 +1292,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美股反弹，今日怒涨$18,000！反转开始还是最后的逃命破？"
+        "RSS 有效，最新标题: 3支ETF攻守兼备！现在可买入布局，长期稳定盈利"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1375,7 +1378,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 2027年金融危机！不同阶段，现金股票黄金房产比例分配！"
+        "RSS 有效，最新标题: 南京知名大学教授巧妙维权被抓，预计马拉松比赛在中共国要停止举办了"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1394,7 +1397,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 【老蛮频道】什么才是真正的“反内卷”"
+        "RSS 有效，最新标题: 【老蛮频道】大而美法案通过之后，川普只剩下一个目标：击倒中国"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1653,7 +1656,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 20261130直播：黄仁勋复辟：国会磨刀霍霍准备开审，老黄雇精英团队套招背词；"
+        "RSS 有效，最新标题: 黄仁勋复辟：听证会突生变数、前夜投名状、左右川普的两股力量/直播精选"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1672,7 +1675,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 2026/11/30(一)台韓國家隊大護盤 誰能擋外資?恐慌退潮!低點已浮現?【"
+        "RSS 有效，最新标题: 2026/12/1(二)美股止跌了!12月能解套嗎?老黃闖國會 AI能翻身?【早"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1710,7 +1713,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: AI科技巨頭撕破臉！蘋果才控告OpenAI竊取技術，如今OpenAI竟然反告蘋果"
+        "RSS 有效，最新标题: 鴻海股價漲不動想換股？專家揭示續抱2大關鍵！"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1729,7 +1732,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 基本面選股｜【浦男搜股】EP.431"
+        "RSS 有效，最新标题: 面板雙虎要漲了？台玻富喬又來了？華邦電報復反彈？南亞翻多了？2026/12/01"
       ],
       "issues": [
         {
@@ -1754,7 +1757,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 月薪5萬以下，最好的投資方式"
+        "RSS 有效，最新标题: 0050不要無腦定期定額！  ft.詹璇依｜SHIN LI 李勛"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1773,7 +1776,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 【自由女神邱沁宜】台股收復年線與4萬 跌深反彈？落底了 Feat.朱家泓"
+        "RSS 有效，最新标题: 【自由女神邱沁宜】台股2天狂飆近2800點！別再死抱慘賠的AI！改買金融股年賺1"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1918,7 +1921,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 殖利率飆20%↑&破發照樣月月狂配！00406A被搶爆「領到回本」躺著賺？｜懶錢"
+        "RSS 有效，最新标题: 台股股災/大跌怎麼辦？我「一定會做3件事」 該加碼抄底嗎｜懶錢包LazyWall"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1937,7 +1940,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: EP358. SPCX 算力降價傳言、谷歌最近很厲害、巨頭要收 Agent 過路"
+        "RSS 有效，最新标题: 馬斯克霸氣捐 SpaceX 股票給美國所有兒童！為什麼這個捐贈可能是史上最重大的"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1972,7 +1975,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 台股收復年線.月線 下一步看季線? 12月反彈條件? 全球資金換座位 手中跌深反"
+        "RSS 有效，最新标题: 美股將開始23小時交易(12/6)!在意美股的台灣投資人該注意的風險?【理財最錢"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -2013,7 +2016,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 黃金電腦商場4銀主舖拍賣全場零反應流拍! 旺角一線街舖租大跌約63%, 竟比沙士"
+        "RSS 有效，最新标题: 鐵路新盤近9成蝕讓！黃竹坑宗全軍覆沒 晉環平均蝕29% 康城晉海都頂唔順? 各站"
       ],
       "issues": [
         {
@@ -2038,7 +2041,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Elon Musk’s Tesla and SpaceX Near Histor"
+        "RSS 有效，最新标题: The Cult $3K Hit That Upended Watchmakin"
       ],
       "issues": [
         {
@@ -2063,7 +2066,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: The Tech Comeback Trade Is Roaring Again"
+        "RSS 有效，最新标题: Trump Says Nvidia's Huang Should Be Allo"
       ],
       "issues": [
         {
@@ -2088,7 +2091,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: ICC trial of ex-Philippines president Du"
+        "RSS 有效，最新标题: LIVE: Fires break out as Hezbollah suppo"
       ],
       "issues": [
         {
@@ -2113,7 +2116,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Raga Finance：4點痴線財經 20261130 - 第三節：南韓去完槓"
+        "RSS 有效，最新标题: 《美股Vin化爐》：大摩Mike哥報告：買啦喂～，Google反彈7%／Ant紅"
       ],
       "issues": [
         {
@@ -2138,7 +2141,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 地政總署處理補地價個案竟要29年？官員只顧自己人工不理政府收入？官僚怠懶作風繼續"
+        "RSS 有效，最新标题: 僥倖之心最終釀成宏福苑悲劇？要賠上人命先肯正視問題？點解香港永遠及不上新加坡政策"
       ],
       "issues": [
         {
@@ -2163,7 +2166,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 股債金幣全破底？何時反彈？這套分析方法告訴你"
+        "RSS 有效，最新标题: 四次升息都攔不住，印尼匯率為何跌跌不休？會崩盤嗎？拖累亞洲？"
       ],
       "issues": [
         {
@@ -2188,7 +2191,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 看懂美国在核武器上的死穴，中国就能不费一兵一卒和平统一【眉山论剑】"
+        "RSS 有效，最新标题: 我问你想了解中国什么，你问我如何申请剑桥？| 殷之光"
       ],
       "issues": [
         {
@@ -2213,7 +2216,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: China, US & Russia Meet in Shenzhen: Wha"
+        "RSS 有效，最新标题: 台中翻盘、民生失焦、美国补刀，2028谁会栽跟头？【两岸圆桌派第55期】陈凤馨×"
       ],
       "issues": [
         {
@@ -2260,7 +2263,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 2026/11/30黃智賢夜問1905集直播 雙北藍白合VS綠已成五五波！/國民"
+        "RSS 有效，最新标题: 花蓮雲林國民黨政治家族長期把持！空白票跟選舉名冊莫名遺失疑雲重重！"
       ],
       "issues": [
         {
@@ -2285,7 +2288,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 金訪中! 不尋常!"
+        "RSS 有效，最新标题: 《33南北线》赖岳谦 宋雨璇｜ 中朝跨大步！中塑新秩序！"
       ],
       "issues": [
         {
@@ -2310,7 +2313,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 這籤詩已預言！沈伯洋落選？【亮哥精選｜郭正亮】@funseeTW @郭正亮頻道"
+        "RSS 有效，最新标题: 國民黨輸掉中台灣! 郭正亮驚呼綠營版圖「從屏東一路推到台中」 竹縣彰化成出血傷口"
       ],
       "issues": [
         {
@@ -2335,7 +2338,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: “小三通”攻略走红岛内 朱松岭：两岸地缘人文相近 岛内民众赴陆宾至如归#海峡新干"
+        "RSS 有效，最新标题: 翁晓玲轰卓荣泰不适格适任 台立法机构应该将他列为“拒绝往来户”!#海峡新干线"
       ],
       "issues": [
         {
@@ -2440,7 +2443,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: He Couldn't Handle One Real Uyghur (Inte"
+        "RSS 有效，最新标题: The Real Price of Saving Nvidia’s CEO (A"
       ],
       "issues": [
         {
@@ -2542,7 +2545,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 13年燒掉上百億，我確定GTA 6就是工業奇蹟"
+        "RSS 有效，最新标题: 全世界各地的插座，為何統一起來就那麼難？"
       ],
       "issues": [
         {
@@ -2567,7 +2570,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 从万元顶奢到县城三百块，希尔顿为啥成了酒店界南极人？- IC实验室出品"
+        "RSS 有效，最新标题: 百亿补贴打了个寂寞，京东外卖为何溃败？- IC实验室出品"
       ],
       "issues": [
         {
@@ -2592,7 +2595,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: How China Engages｜The order debate: Is C"
+        "RSS 有效，最新标题: Xi Jinping holds talks with DPRK top lea"
       ],
       "issues": [
         {
@@ -2617,7 +2620,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: “福建非遗 献给世界的礼物”文旅推介会 | CCTV"
+        "RSS 有效，最新标题: [山水间的家第五季]现代化技术迭代 使农民不再仅仅靠天吃饭 | CCTV"
       ],
       "issues": [
         {
@@ -2667,7 +2670,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 新聞今日談｜美航母水下危機來了？俄新核潛艇“彼爾姆”號入列、將赴太平洋！日本部署"
+        "RSS 有效，最新标题: 現場畫面｜金正恩亮相北京 習近平舉行儀式歡迎！天安門廣場鳴禮炮21響、軍樂團奏響"
       ],
       "issues": [
         {
