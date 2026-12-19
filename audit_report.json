@@ -1,11 +1,11 @@
 {
   "summary": {
-    "audited_at": "2026-12-18T08:01:04.329737+00:00",
+    "audited_at": "2026-12-19T07:43:36.669521+00:00",
     "total_kols": 122,
     "included_kols": 83,
     "quarantined_kols": 39,
-    "pass": 53,
-    "warn": 69,
+    "pass": 30,
+    "warn": 92,
     "fail": 0,
     "total_items": 249,
     "mock_items": 0,
@@ -30,7 +30,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: This Is What ALWAYS Happens Before A Bub"
+        "RSS 有效，最新标题: This Is What “ALWAYS” Happens Before A M"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -49,7 +49,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: How The System Extracts Your Health"
+        "RSS 有效，最新标题: The Fed Is Raising Rates Into This"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -68,7 +68,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 10 Things You'll Regret Buying in 2027"
+        "RSS 有效，最新标题: What arcade game produces the most profi"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -163,7 +163,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: ADOBE's NUMBERS TELL YOU ABOUT AI + What"
+        "RSS 有效，最新标题: Copper Stocks Strategy + Ero Copper TSE:"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -201,7 +201,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: My final Warning to all investors‼️"
+        "RSS 有效，最新标题: #1 best life changing stock to buy for 2"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -238,14 +238,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 15 Side Hustles You Can Start From Home "
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "handle 缺失"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -263,11 +267,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Here are ways to give without overspendi"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 14,
@@ -283,7 +292,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Trump's 2027 Plan Starts On January 1st "
+        "RSS 有效，最新标题: Trump Is About To Change Your Mortgage F"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -339,11 +348,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: I’m Buying Google Stock at a 52-Week Low"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 18,
@@ -405,7 +419,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Generational Opportunity or Value Trap? "
+        "RSS 有效，最新标题: Peter Lynch: Micron Looks STUPID Cheap… "
       ],
       "issues": [],
       "verdict": "PASS"
@@ -423,11 +437,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 风云突变！  重磅！靴子落地了....！小甜甜 回来了...！"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 22,
@@ -442,11 +461,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美股：今天涨得目瞪狗呆。【2026-12-17】"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 23,
@@ -461,11 +485,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 【每日要聞】Dario被踢爆，硅谷集體打小人！半導體強勢反彈，行業五大利好，聖誕"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 24,
@@ -617,11 +646,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美股已是全球最大的剛性泡沫！泡沫經濟綁架美國，存量博弈愈加殘酷！華爾街金融幫漁翁"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 31,
@@ -636,14 +670,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美股暴力反弹！315亿美元潜在买盘，标普发出二次见底信号，2027年大反转要来了"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "handle 缺失"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -727,11 +765,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Singapore Bank Stocks Crashed. Are They "
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 36,
@@ -778,11 +821,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Bank of England Interest Rate Decision D"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 39,
@@ -825,7 +873,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Do We Really Need Cars Anymore?"
+        "RSS 有效，最新标题: How To Talk To a Partner About Money"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -843,11 +891,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Trump's Sugar Babe Demands The Fed Cuts "
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 42,
@@ -900,11 +953,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Why Smart Investors Make Costly Mistakes"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 45,
@@ -1064,7 +1122,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 【開市Talk】港股無催化劑 上到 22500已經收貨｜吼金 金礦股 內銀高息｜"
+        "RSS 有效，最新标题: 【星級輪證】港股反彈無力恐聖誕前穿底"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1083,7 +1141,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 网友爆料底层现状，真实情况触目惊心，信息量炸裂！"
+        "RSS 有效，最新标题: 网友分享自己昆山日结工的经历，一天干15个小时，到手150元，室友竟然活活饿死在"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1102,7 +1160,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 【教大校友與領袖對談】從起跑線到第二跑道｜倪文玲博士 JP × 石偉雄先生 MH"
+        "RSS 有效，最新标题: 前嶺大校長鄭國漢旅居美國 分享親身經歷: 「美國講自由 但剝削我自由」 ｜信報專"
       ],
       "issues": [
         {
@@ -1126,11 +1184,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 全球債務衝破2900萬億，2027年國債、AI債雙殺？施永青：加息等於駱駝背上放"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 56,
@@ -1145,11 +1208,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 姚浩然  Patrick 直擊市況︱逢港股交易日9時於《開市追揸沽》陪你開市︱【"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 57,
@@ -1181,7 +1249,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美股急彈債市唔跟 提防四巫日回馬槍｜港股｜美股｜恒指｜債息息差｜HYG｜CDS｜"
+        "RSS 有效，最新标题: 【AI進化論】｜2026年12月19日（周六）｜傳統社福遇上AI，如何撞出新火花"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1199,11 +1267,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 《央视财经评论》 20261217 推动经济持续向新向优向好 高水平对外开放 如"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 60,
@@ -1219,7 +1292,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美股 最简单部分近尾声！MU财报大幅回吐！AVGO、MRVL、NVDA、AMD、"
+        "RSS 有效，最新标题: 美股 三连涨，圣诞老人提前送礼！后面你愿意抬轿子吗？短期看点7250争夺！"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1358,11 +1431,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美联储在憋什么大招？美股迎来关键转折！你该如何应对？"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 67,
@@ -1377,11 +1455,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 中共政府正在全网封杀这视频，这个女孩真勇敢！"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 68,
@@ -1415,14 +1498,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 美國會通過重磅法案！制裁中共官員和醫生：國會辯論及表決全記錄（中文字幕）"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -1550,11 +1637,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 歷史總是驚人相似？！用 2018 情境推演 2027 兩訊號達成的佈局點"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 75,
@@ -1655,11 +1747,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 中国经济继续恶化/直播精选"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 81,
@@ -1674,11 +1771,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 2026/12/18(五)輝達狂飆12% 年底還有戲?央行全面鬆綁!房市能起死回"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 82,
@@ -1693,11 +1795,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 恐慌之月0050卻破400萬人 二大訊號看極端情境😲 千億ETF在AI利空扮演什"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 83,
@@ -1712,11 +1819,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 八旬失智母賣房錢全給兒？專家揭守住老本秘訣！"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 84,
@@ -1732,7 +1844,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: ABF還有救嗎?｜【浦男搜股】EP.445"
+        "RSS 有效，最新标题: 報復反彈來了？記憶體急跌不怕？花旗大砍國巨目標價！2026/12/18【老王不只"
       ],
       "issues": [
         {
@@ -1756,11 +1868,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 2027無腦神卡，國內刷卡都5%｜SHIN LI 李勛"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 86,
@@ -1794,11 +1911,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: AI 駭客入侵，資安需求激增！哪些資安股值得關注？"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 88,
@@ -1877,7 +1999,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: EP723 | 🦴"
+        "RSS 有效，最新标题: EP724 | 🌧"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -1917,11 +2039,16 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 有5張009816「就贏60%投資人」　20張有多強？1表懂存到財富自由！｜懶錢"
+        "在线验证：频道页身份一致"
       ],
-      "issues": [],
-      "verdict": "PASS"
+      "issues": [
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
+        }
+      ],
+      "verdict": "WARN"
     },
     {
       "id": 94,
@@ -1972,7 +2099,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 高資產大戶的投資配置與思維! 成長與現金流兼顧【理財最錢線】【胡睿涵、張瀚文】2"
+        "RSS 有效，最新标题: CBOE 美債 ETF 選擇權 60 秒看懂 |期貨觀察室"
       ],
       "issues": [],
       "verdict": "PASS"
@@ -2012,14 +2139,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 361萬億人民幣去晒邊? 中國貨幣量係美國2.3倍! 10年債息史上首次跌穿1."
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2038,7 +2169,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Howard Lutnick Gives Heated Senate Testi"
+        "RSS 有效，最新标题: The Biotech Company Bringing Magic Mushr"
       ],
       "issues": [
         {
@@ -2063,7 +2194,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: BOJ Hikes Rates to 30-Year High"
+        "RSS 有效，最新标题: Wall Street Week | Making Cities Investa"
       ],
       "issues": [
         {
@@ -2088,7 +2219,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: LIVE: Qatar celebrates its national day"
+        "RSS 有效，最新标题: Mangione sentenced, Chef 'Jacky' funeral"
       ],
       "issues": [
         {
@@ -2113,7 +2244,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Raga Finance：4點痴線財經 20261218 - 主持：莫灝楠 Ca"
+        "RSS 有效，最新标题: 裸聊 第345集之Eugene遊泰中「Kenny博士再講洗衣機、悠長vs油牆假期"
       ],
       "issues": [
         {
@@ -2137,14 +2268,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 所有公司機構都在等黑客攻擊？香港網絡保安猶如「冇掩雞籠」？政府18招起不到作用？"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2162,14 +2297,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: G7五大央行齊加息，20年來第一次，全球利率普漲，錢包你還撐得住嗎？"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2259,14 +2398,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 2026/12/18黃智賢夜問1918集 直播 愛潑斯坦法案2.0！川普跛腳！共"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2284,14 +2427,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 《琴问谦答》赖岳谦 周玉琴 精选  | 普京记者会！几层意思？"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2310,7 +2457,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 趙少康憑什麼自己定義誰是紅？#shorts @funseeTW @郭正亮頻道"
+        "RSS 有效，最新标题: 國民黨不能再閃避兩岸路線終局！#shorts @funseeTW @郭正亮頻道"
       ],
       "issues": [
         {
@@ -2335,7 +2482,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 唐湘龙：金门永远是福建的一部分。#台海时刻"
+        "RSS 有效，最新标题: 特朗普明确表示“不支持台湾地区领导人的想法和举动” 杨永明：迎头“暴击”赖清德#"
       ],
       "issues": [
         {
@@ -2364,14 +2511,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: We asked foreigners who moved back to Eu"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2415,7 +2566,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: America Spent a Fortune on Africa...Chin"
+        "RSS 有效，最新标题: How China Outsmarted the United States i"
       ],
       "issues": [
         {
@@ -2440,7 +2591,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Did the U.S. Arrest 2 Canadians to Prote"
+        "RSS 有效，最新标题: Why Americans Pay for Big Tech's AI Data"
       ],
       "issues": [
         {
@@ -2489,14 +2640,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Cultural Erasure in Xizang?"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2541,14 +2696,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 馬斯克又放狠話，要給晶片製造行業上上強度？"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2592,7 +2751,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: Live: Giant snowman returns to Harbin, n"
+        "RSS 有效，最新标题: CGTN's Within the Turning Tide: The New "
       ],
       "issues": [
         {
@@ -2617,7 +2776,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: [宗师列传·先秦诸子传]昼地三日 失望离齐 | CCTV"
+        "RSS 有效，最新标题: [山水间的家第五季]百人桨板竞速赛 以赛聚客 以赛促农 | CCTV"
       ],
       "issues": [
         {
@@ -2641,14 +2800,18 @@
       "pool_titles": 0,
       "total_items": 3,
       "online": [
-        "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: How Sanya Is Redefining the Holiday Expe"
+        "在线验证：频道页身份一致"
       ],
       "issues": [
         {
           "level": "WARN",
           "code": "META",
           "msg": "fans 缺失/未填写"
+        },
+        {
+          "level": "WARN",
+          "code": "ONLINE",
+          "msg": "RSS HTTP 503"
         }
       ],
       "verdict": "WARN"
@@ -2667,7 +2830,7 @@
       "total_items": 3,
       "online": [
         "在线验证：频道页身份一致",
-        "RSS 有效，最新标题: 中醫名家大講堂｜這種運動每周三次 練肺又練腦 #鳳凰大健康 #中醫名家大講堂"
+        "RSS 有效，最新标题: 【直播回顧】鳳凰全球直擊LIVE｜突發‼️日本通過新版“安保三文件”加速擴軍！防"
       ],
       "issues": [
         {
