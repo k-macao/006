@@ -2,8 +2,8 @@
   "meta": {
     "author": "章鱼 AI·全景分析",
     "title": "全球财经金融 KOL 精选名单 · 多空全景战报",
-    "date": "2026年12月19日",
-    "generated_at": "2026-12-19T07:41:16.917633",
+    "date": "2026年12月20日",
+    "generated_at": "2026-12-20T07:51:46.730885",
     "active_count": 83,
     "verified_count": 83,
     "inactive_count": 39,
@@ -12,13 +12,13 @@
     "authenticity_policy": "verified-youtube-rss-only",
     "stats": {
       "total": 249,
-      "bull": 37,
-      "bear": 69,
-      "neutral": 143,
-      "bull_ratio": 15,
+      "bull": 34,
+      "bear": 70,
+      "neutral": 145,
+      "bull_ratio": 14,
       "bear_ratio": 28,
-      "neutral_ratio": 57,
-      "avg_power": 57,
+      "neutral_ratio": 58,
+      "avg_power": 56,
       "dominant": "空头"
     },
     "engine": "DeepSeek + 启发式",
@@ -27,7 +27,7 @@
       "msg": "执行成功",
       "topic": "",
       "mode": "一对一",
-      "pushed_at": "2026-12-19T07:43:38.255234"
+      "pushed_at": "2026-12-20T07:54:54.190219"
     }
   },
   "active_kols": [
@@ -52,7 +52,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 64,
-        "avg_power": 56,
+        "avg_power": 55,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -63,14 +63,14 @@
           "published": "2026-12-17T21:00:03+00:00",
           "summary": "Head to https://cars.com/graham and find your next car today! | Let's talk about the stock market bubble and what this means for investing throughout the economy - Enjoy! Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTM",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 68,
-          "reason": "标题直指市场崩盘前兆并讨论股市泡沫，风险警示意味浓厚",
+          "power": 66,
+          "reason": "标题警示市场崩盘前兆并讨论股市泡沫，风险提示意味明显",
           "advice": "控制仓位，警惕回调风险",
           "engine": "deepseek"
         },
@@ -81,15 +81,15 @@
           "published": "2026-12-17T18:00:39+00:00",
           "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 46,
-          "reason": "内容为理财书籍排名，属知识分享，无明确多空市场信号",
-          "advice": "可作学习参考，不涉交易",
+          "power": 57,
+          "reason": "内容为理财书籍排名推荐，属知识分享，无明确多空方向",
+          "advice": "可参考学习，不构成交易信号",
           "engine": "deepseek"
         },
         {
@@ -99,15 +99,15 @@
           "published": "2026-12-15T17:00:02+00:00",
           "summary": "Add me on Instagram: GPStephan\n\nFOLLOW MY INVESTMENTS / STOCKS HERE: https://getblossom.onelink.me/SOfu/grahamstephan \n\nPROMOTIONAL OFFER: Get a TRANSFER BONUS when you sign up and make a deposit using my paid affiliate ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCV6KDgJskWaEckne5aPA0aQ",
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 55,
-          "reason": "内容为理财习惯排名，偏个人成长科普，无市场方向判断",
-          "advice": "关注习惯养成，勿据此操作",
+          "power": 44,
+          "reason": "内容为理财习惯排名，属个人理财科普，无市场多空指向",
+          "advice": "关注习惯养成，非操作依据",
           "engine": "deepseek"
         }
       ]
@@ -133,7 +133,7 @@
         "bear_count": 2,
         "neutral_count": 1,
         "avg_confidence": 75,
-        "avg_power": 67,
+        "avg_power": 61,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -149,10 +149,10 @@
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "空头",
-          "confidence": 80,
-          "power": 68,
-          "reason": "美联储加息叠加AI万亿借贷，债权人开始紧张，融资风险上升",
-          "advice": "减持高杠杆AI股，保留现金",
+          "confidence": 78,
+          "power": 66,
+          "reason": "美联储加息叠加AI万亿借贷风险，贷款人开始紧张，融资环境趋紧",
+          "advice": "控制杠杆，回避高负债AI股",
           "engine": "deepseek"
         },
         {
@@ -168,9 +168,9 @@
           "date_str": "12-18",
           "sentiment": "空头",
           "confidence": 85,
-          "power": 80,
-          "reason": "直指AI泡沫破裂，增发潮与收入停滞，融资环境恶化",
-          "advice": "规避AI概念，逢高减仓",
+          "power": 75,
+          "reason": "直指AI泡沫开始破裂，增发股票激增而收入停滞，融资难度上升",
+          "advice": "减仓AI概念，保留现金观望",
           "engine": "deepseek"
         },
         {
@@ -186,9 +186,9 @@
           "date_str": "12-18",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 53,
-          "reason": "批判GDP与增长质量，属宏观反思，未指向具体多空交易",
-          "advice": "保持配置，关注长期价值",
+          "power": 43,
+          "reason": "批判GDP增长未带来福祉，属宏观反思，未直接指向市场多空",
+          "advice": "关注防御性资产，勿追高",
           "engine": "deepseek"
         }
       ]
@@ -214,7 +214,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 62,
-        "avg_power": 51,
+        "avg_power": 48,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -231,9 +231,9 @@
           "date_str": "12-18",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 51,
+          "power": 44,
           "reason": "街机游戏盈利话题属娱乐科普，无明确市场多空指向",
-          "advice": "内容无交易信号，可忽略",
+          "advice": "内容无关投资，可忽略",
           "engine": "deepseek"
         },
         {
@@ -249,9 +249,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 65,
-          "power": 49,
-          "reason": "消费省钱清单偏个人理财建议，未涉及市场方向判断",
-          "advice": "仅作消费参考，不构成操作",
+          "power": 56,
+          "reason": "消费省钱清单偏个人理财建议，未涉及资产多空判断",
+          "advice": "参考节流思路，非交易信号",
           "engine": "deepseek"
         },
         {
@@ -267,9 +267,9 @@
           "date_str": "12-14",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 54,
-          "reason": "收入分位对比属收入科普，客观展示数据无多空倾向",
-          "advice": "无交易指向，仅供自我对照",
+          "power": 46,
+          "reason": "收入分位对比属客观数据科普，无明确看多或看空立场",
+          "advice": "对照自查，不构成操作依据",
           "engine": "deepseek"
         }
       ]
@@ -294,8 +294,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 63,
-        "avg_power": 51,
+        "avg_confidence": 66,
+        "avg_power": 55,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -311,9 +311,9 @@
           "is_mock": false,
           "date_str": "12-11",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 42,
-          "reason": "内容为调侃财经短视频的娱乐向复盘，未给出明确多空观点",
+          "confidence": 62,
+          "power": 56,
+          "reason": "标题为调侃财经短视频的娱乐内容，仅提及未持有比特币与英伟达，无明确多空观点",
           "advice": "娱乐内容，不构成操作依据",
           "engine": "deepseek"
         },
@@ -329,10 +329,10 @@
           "is_mock": false,
           "date_str": "11-27",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 67,
-          "reason": "聚焦科技股抛售、宏观担忧与AI焦虑，风险提示意味明显",
-          "advice": "科技仓位谨慎，控制回撤风险",
+          "confidence": 76,
+          "power": 65,
+          "reason": "聚焦科技股抛售，并讨论宏观担忧与AI焦虑，风险警示意味明显",
+          "advice": "科技仓位适度减仓，控制回撤",
           "engine": "deepseek"
         },
         {
@@ -347,10 +347,10 @@
           "is_mock": false,
           "date_str": "11-13",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 46,
-          "reason": "客观解读加拿大税改预算，未明确利好或利空方向",
-          "advice": "关注税改细则，暂不调整仓位",
+          "confidence": 60,
+          "power": 44,
+          "reason": "介绍加拿大预算税改，属政策解读，未直接指向市场多空方向",
+          "advice": "关注税改细则，评估持仓影响",
           "engine": "deepseek"
         }
       ]
@@ -376,7 +376,7 @@
         "bear_count": 2,
         "neutral_count": 1,
         "avg_confidence": 66,
-        "avg_power": 57,
+        "avg_power": 60,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -387,14 +387,14 @@
           "published": "2026-12-12T12:33:08+00:00",
           "summary": "Go to https://surfshark.com/boyle or use code BOYLE at checkout to get 4 extra months of Surfshark!\n\nBitcoin fell about 30% in three days after the NSA warned that AI labs had found weaknesses in \"some cryptography curre",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
           "is_mock": false,
           "date_str": "12-12",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 59,
-          "reason": "AI发现加密弱点致比特币三日跌30%，加密资产安全叙事受冲击",
+          "power": 69,
+          "reason": "AI或破解加密算法致比特币三日跌30%，加密资产安全风险上升",
           "advice": "规避加密资产，控制风险敞口",
           "engine": "deepseek"
         },
@@ -405,15 +405,15 @@
           "published": "2026-12-05T11:52:53+00:00",
           "summary": "Go to http://ground.news/pb for a better way to stay informed. Subscribe for 40% off unlimited access to worldwide coverage through my link.\n\nWarren Buffett, who died this week at the age of 96, spent fifty years being t",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
           "is_mock": false,
           "date_str": "12-05",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 56,
+          "power": 48,
           "reason": "复盘巴菲特投资方法论，属历史回顾，无明确多空指向",
-          "advice": "学习框架，暂不据此操作",
+          "advice": "参考价值投资，勿追高",
           "engine": "deepseek"
         },
         {
@@ -423,15 +423,15 @@
           "published": "2026-11-28T17:32:50+00:00",
           "summary": "They can't harm you, if they can't find you! Use code boyle at the link below and get 60% off an annual plan: https://incogni.com/boyle\n\nJensen Huang is back as Nvidia's CEO, just eleven days after resigning over a spy s",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCASM0cgfkJxQ1ICmRilfHLw",
           "is_mock": false,
           "date_str": "11-28",
           "sentiment": "空头",
           "confidence": 68,
-          "power": 57,
-          "reason": "英伟达被国有化且CEO涉间谍风波，政策与治理风险上升",
-          "advice": "减持相关仓位，警惕政策风险",
+          "power": 64,
+          "reason": "英伟达被国有化且CEO涉间谍风波，政策与治理风险显著",
+          "advice": "减持相关仓位，观望事态",
           "engine": "deepseek"
         }
       ]
@@ -456,8 +456,8 @@
         "bull_count": 2,
         "bear_count": 0,
         "neutral_count": 1,
-        "avg_confidence": 69,
-        "avg_power": 58,
+        "avg_confidence": 66,
+        "avg_power": 56,
         "battle_text": "2多 vs 0空 vs 1中性"
       },
       "items": [
@@ -468,14 +468,14 @@
           "published": "2026-12-17T22:49:16+00:00",
           "summary": "✅ ReinvestOne code CyberWeek: https://meetkevin.com Lock in LIFETIME Access 🚨 Briefly extended to Dec 9 11:59pm\n✅ Liquid: https://meetkevin.com/liquid (Sponsor) ⚠️ Paid ad. Liquid funded my account. Leverage can wipe you",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCUvvj5lwue7PspotMDjk5UA",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 69,
-          "reason": "标题称证词显示股票便宜，释放估值低估与买入信号",
+          "power": 65,
+          "reason": "标题称证词后股票便宜，暗示估值有吸引力，偏多但含赞助推广",
           "advice": "逢低分批布局，控制仓位",
           "engine": "deepseek"
         },
@@ -486,15 +486,15 @@
           "published": "2026-12-17T19:13:18+00:00",
           "summary": "✅ ReinvestOne code ANNIVERSARY: https://meetkevin.com Lock in LIFETIME Access (ends TONIGHT Dec 17, 11:59 PM PT)\n✅ Invest in VC with as little as $500: https://meetkevin.com/venture (Sponsor)\n✅ Kalshi code MeetKevin: htt",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCUvvj5lwue7PspotMDjk5UA",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "多头",
-          "confidence": 75,
-          "power": 63,
-          "reason": "称证词翻转市场情绪，暗示资金转向做多",
-          "advice": "顺势加仓，设好止损",
+          "confidence": 70,
+          "power": 60,
+          "reason": "称证词翻转股市，释放利好情绪，但摘要多为推广链接",
+          "advice": "顺势轻仓参与，设止损",
           "engine": "deepseek"
         },
         {
@@ -504,15 +504,15 @@
           "published": "2026-12-17T18:01:54+00:00",
           "summary": "✅ ReinvestOne code ANNIVERSARY: https://meetkevin.com Lock in LIFETIME Access (ends TONIGHT Dec 17, 11:59 PM PT)\n✅ Invest in VC with as little as $500: https://meetkevin.com/venture (Sponsor)\n✅ Kalshi code MeetKevin: htt",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCUvvj5lwue7PspotMDjk5UA",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 44,
-          "reason": "仅提及芯片证词与英伟达，未明确多空方向",
-          "advice": "观望为主，等待信号确认",
+          "confidence": 58,
+          "power": 45,
+          "reason": "仅提及芯片证词与英伟达，未明确多空方向，信息不足",
+          "advice": "观望为主，等待明确信号",
           "engine": "deepseek"
         }
       ]
@@ -538,7 +538,7 @@
         "bear_count": 1,
         "neutral_count": 1,
         "avg_confidence": 69,
-        "avg_power": 62,
+        "avg_power": 64,
         "battle_text": "1多 vs 1空 vs 1中性"
       },
       "items": [
@@ -549,15 +549,15 @@
           "published": "2026-11-30T20:53:29+00:00",
           "summary": "Join the Joseph Carlson Show community, and gain access to Qualtrim at: https://www.qualtrim.com/auth/register\n\n0:00 – Will AI Destroy the Stock Market?\n1:31 – Who Is Leopold Aschenbrenner?\n8:55 – His New AI Predictions ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCbta0n8i6Rljh0obO7HzG9A",
           "is_mock": false,
           "date_str": "11-30",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 46,
-          "reason": "标题谈AI将永久改变投资，内容偏主题探讨，多空方向不明确",
-          "advice": "观望为主，关注AI主线演变",
+          "power": 58,
+          "reason": "标题谈AI将永久改变投资，属长期主题探讨，未给出明确多空方向",
+          "advice": "关注AI主题，暂不追高",
           "engine": "deepseek"
         },
         {
@@ -567,15 +567,15 @@
           "published": "2026-08-12T21:22:36+00:00",
           "summary": "Join the Joseph Carlson Show community, and gain access to Qualtrim at: https://www.qualtrim.com/auth/register\n\n00:00 Overview\n01:24 IMAX\n08:33 Reddit\n11:39 MELI\n13:20 Adobe\n16:28 Nike\n17:50 Rollins\n19:40 Copart\n23:04 Ne",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCbta0n8i6Rljh0obO7HzG9A",
           "is_mock": false,
           "date_str": "08-12",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 71,
-          "reason": "标题点名9只潜力股，属选股推荐，隐含看多成长与回报预期",
-          "advice": "精选标的，分批逢低布局",
+          "power": 65,
+          "reason": "列出9只潜力股并逐一点评，偏积极选股导向，隐含看多意图",
+          "advice": "精选个股，分批逢低布局",
           "engine": "deepseek"
         },
         {
@@ -585,15 +585,15 @@
           "published": "2026-06-08T20:40:10+00:00",
           "summary": "Join the Joseph Carlson Show community, and gain access to Qualtrim at: https://www.qualtrim.com/auth/register\n\n00:00 Overview\n02:00 The Market Is Getting More Volatile\n08:00 Steve Eisman's Bearish Take\n19:48 Meta Rumore",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCbta0n8i6Rljh0obO7HzG9A",
           "is_mock": false,
           "date_str": "06-08",
           "sentiment": "空头",
           "confidence": 75,
-          "power": 70,
-          "reason": "标题直言股票将下跌，并引述Eisman看空观点，风险警示明显",
-          "advice": "控制仓位，规避高波动标的",
+          "power": 69,
+          "reason": "标题直指个股下跌，并引用Eisman看空观点，市场波动加剧",
+          "advice": "控制仓位，警惕回调风险",
           "engine": "deepseek"
         }
       ]
@@ -619,7 +619,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 60,
-        "avg_power": 54,
+        "avg_power": 49,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -630,13 +630,13 @@
           "published": "2026-12-18T08:02:14+00:00",
           "summary": "Copper Investing Report https://sven-carlin-research-platform.teachable.com/courses/stock-market-research-platform/lectures/43656795\n\nBuy Global Stocks With Interactive Brokers:\nhttps://www.interactivebrokers.com/mkt/?sr",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCrTTBSUr0zhPU56UQljag5A",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 54,
+          "confidence": 62,
+          "power": 45,
           "reason": "铜股策略与Ero Copper研报属价值分析，未明确多空方向",
           "advice": "关注铜价走势，等待明确信号",
           "engine": "deepseek"
@@ -648,15 +648,15 @@
           "published": "2026-12-17T18:00:31+00:00",
           "summary": "Buy Global Stocks With Interactive Brokers:\nhttps://www.interactivebrokers.com/mkt/?src=svencarlinphdy4&amp;url=%2Fen%2Findex.php%3Ff%3D1338\nGet Your Fixed Price Forever on the Research Platform Before Jan 2027 Increase:",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCrTTBSUr0zhPU56UQljag5A",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 57,
-          "reason": "探讨Adobe数据与AI及Jensen动向，偏客观分析无明确多空",
-          "advice": "跟踪AI业务进展，暂不操作",
+          "confidence": 60,
+          "power": 44,
+          "reason": "探讨Adobe财务与AI及Jensen动向，属客观复盘无明确倾向",
+          "advice": "跟踪AI业务进展，暂不追高",
           "engine": "deepseek"
         },
         {
@@ -666,15 +666,15 @@
           "published": "2026-12-17T13:00:16+00:00",
           "summary": "Get Your Fixed Price Forever on the Research Platform Before Jan 2027 Increase: https://sven-carlin-research-platform.teachable.com/p/stock-market-research-platform  \nBuy Global Stocks With Interactive Brokers:\nhttps://w",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCrTTBSUr0zhPU56UQljag5A",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 62,
-          "power": 51,
-          "reason": "沃尔玛内在价值测算属估值分析，未给出明确买卖倾向",
-          "advice": "结合估值区间，逢低关注",
+          "confidence": 58,
+          "power": 58,
+          "reason": "沃尔玛内在价值测算属估值分析，未释放明确多空信号",
+          "advice": "等待估值安全边际再布局",
           "engine": "deepseek"
         }
       ]
@@ -694,16 +694,34 @@
         "active": true
       },
       "aggregate": {
-        "kol_sentiment": "轻度偏多",
-        "kol_color": "bull",
-        "bull_count": 1,
+        "kol_sentiment": "均衡拉锯",
+        "kol_color": "neutral",
+        "bull_count": 0,
         "bear_count": 0,
-        "neutral_count": 2,
-        "avg_confidence": 63,
-        "avg_power": 55,
-        "battle_text": "1多 vs 0空 vs 2中性"
+        "neutral_count": 3,
+        "avg_confidence": 60,
+        "avg_power": 48,
+        "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
+        {
+          "title": "How Much Is 20 lbs of Coins Worth?",
+          "original_title": "How Much Is 20 lbs of Coins Worth?",
+          "link": "https://www.youtube.com/shorts/0YNoGiYQRus",
+          "published": "2026-12-19T15:20:38+00:00",
+          "summary": "",
+          "lang": "英文",
+          "source": "youtube_rss",
+          "source_channel_id": "UCxgAuX3XZROujMmGphN_scA",
+          "is_mock": false,
+          "date_str": "12-19",
+          "sentiment": "中性",
+          "confidence": 60,
+          "power": 52,
+          "reason": "硬币估值属科普趣味内容，无明确多空市场信号",
+          "advice": "仅作知识参考，不构成操作",
+          "engine": "deepseek"
+        },
         {
           "title": "Cost vs Price: MrBeast Chocolate 🤨",
           "original_title": "Cost vs Price: MrBeast Chocolate 🤨",
@@ -716,10 +734,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 54,
-          "reason": "标题对比成本与价格，属财商教育内容，无明确多空指向",
-          "advice": "内容偏科普，观望即可",
+          "confidence": 62,
+          "power": 46,
+          "reason": "成本与价格对比属消费理财科普，未指向具体资产多空",
+          "advice": "关注成本意识，暂不操作",
           "engine": "deepseek"
         },
         {
@@ -735,27 +753,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 50,
-          "reason": "讲述百万富翁匿名赠予故事，属励志叙事，无市场多空信号",
-          "advice": "仅作参考，不构成操作依据",
-          "engine": "deepseek"
-        },
-        {
-          "title": "The EASIEST Ways to Make Money With AI in 2027",
-          "original_title": "The EASIEST Ways to Make Money With AI in 2027",
-          "link": "https://www.youtube.com/watch?v=8XAN_LmliG0",
-          "published": "2026-12-12T10:40:26+00:00",
-          "summary": "Get an EXTRA 30% OFF Higgsfield with code TILBURY (limited to 5,000 people): https://higgsfield.ai/ab/dlutfm\n\n*This extra 30% discount stacks on top of any existing Higgsfield promotions. Only available to the first 5,00",
-          "lang": "英文",
-          "source": "youtube_rss",
-          "source_channel_id": "UCxgAuX3XZROujMmGphN_scA",
-          "is_mock": false,
-          "date_str": "12-12",
-          "sentiment": "多头",
-          "confidence": 72,
-          "power": 63,
-          "reason": "强调用AI赚钱的最简单路径并附优惠推广，偏乐观增长叙事",
-          "advice": "关注AI工具机会，谨慎试水",
+          "power": 47,
+          "reason": "百万富翁赠予故事偏励志叙事，缺乏可交易多空因子",
+          "advice": "理性看待，勿据此跟风",
           "engine": "deepseek"
         }
       ]
@@ -781,7 +781,7 @@
         "bear_count": 0,
         "neutral_count": 1,
         "avg_confidence": 65,
-        "avg_power": 58,
+        "avg_power": 56,
         "battle_text": "2多 vs 0空 vs 1中性"
       },
       "items": [
@@ -792,14 +792,14 @@
           "published": "2026-12-18T22:20:28+00:00",
           "summary": "Let’s talk stocks to buy now for 2027. The stock market 2027 will be very intriguing. There will be fortunes of money to be made in the stock market in 2027 for folks that know the right stocks to watch or stocks to buy ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 63,
-          "reason": "标题强调2027年最佳改变人生的股票，暗示长期上涨机会，但缺乏具体标的与数据支撑",
+          "power": 61,
+          "reason": "标题强调2027年最佳股票与致富机会，释放买入与增长预期",
           "advice": "关注标的，逢低分批布局",
           "engine": "deepseek"
         },
@@ -810,15 +810,15 @@
           "published": "2026-12-17T01:57:11+00:00",
           "summary": "✅ Join My Private Stock Group & apply here → https://www.financialeducationjeremy.com/indx-ytm\n\n❤️ Support the Channel & See Weekly Buys on Patreon https://www.patreon.com/JeremyLefebvre\n\n🔑 Grab Your Free Workshops. Pick",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 55,
-          "power": 45,
-          "reason": "标题为警告但摘要仅为引流推广，未给出明确多空观点或风险依据",
-          "advice": "谨慎甄别，勿盲目跟单",
+          "power": 49,
+          "reason": "标题为警告但摘要以引流推广为主，缺乏明确多空论据",
+          "advice": "观望为主，勿被标题带节奏",
           "engine": "deepseek"
         },
         {
@@ -828,15 +828,15 @@
           "published": "2026-12-15T00:19:08+00:00",
           "summary": "✅ Join My Private Group & apply here → https://www.financialeducationjeremy.com/indx-ytm\n\n❤️ Support the Channel & See Weekly Buys on Patreon https://www.patreon.com/JeremyLefebvre\n\n🔑 Grab Your Free Workshops. Pick the t",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCnMn36GT_H0X-w5_ckLtlgQ",
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "多头",
           "confidence": 68,
-          "power": 66,
-          "reason": "宣称将诞生新百万富翁，释放乐观财富预期，但内容以推广引流为主",
-          "advice": "保持乐观但控制仓位",
+          "power": 60,
+          "reason": "宣称将诞生新百万富翁，暗示上涨与财富机会，情绪偏多",
+          "advice": "小仓位试探，严控风险",
           "engine": "deepseek"
         }
       ]
@@ -861,8 +861,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 64,
-        "avg_power": 55,
+        "avg_confidence": 63,
+        "avg_power": 53,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -873,15 +873,15 @@
           "published": "2026-10-18T10:00:22+00:00",
           "summary": "How I invest my own money, and where my views on money come from. I walk through my whole balance sheet: one global equity fund, a private equity stake in the company that acquired PWL, the house we live in, and more cas",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCDXTQ8nWmx_EhZ2v-kp7QxA",
           "is_mock": false,
           "date_str": "10-18",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 44,
-          "reason": "展示个人资产配置与投资理念，属客观分享，无明确多空指向",
-          "advice": "参考配置思路，勿盲目照搬",
+          "power": 50,
+          "reason": "个人资产配置复盘，含全球股票与私募股权，无明确多空方向",
+          "advice": "参考配置思路，勿盲目跟单",
           "engine": "deepseek"
         },
         {
@@ -891,15 +891,15 @@
           "published": "2026-09-27T10:00:35+00:00",
           "summary": "8:44 the chart title should have shown UPRO (3X), not SSO (2X) from the previous example.\n9:12 the chart title should have shown EET (2X emerging markets).\nSorry about the editing hiccups in this one!\n\n$10,000 in a 3x le",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCDXTQ8nWmx_EhZ2v-kp7QxA",
           "is_mock": false,
           "date_str": "09-27",
           "sentiment": "空头",
           "confidence": 70,
-          "power": 67,
-          "reason": "剖析杠杆ETF波动损耗与长期风险，隐含警示意味",
-          "advice": "谨慎使用杠杆，控制仓位",
+          "power": 58,
+          "reason": "警示杠杆ETF波动损耗与风险，强调长期持有不利",
+          "advice": "规避杠杆ETF，控制风险敞口",
           "engine": "deepseek"
         },
         {
@@ -909,15 +909,15 @@
           "published": "2026-09-13T10:00:38+00:00",
           "summary": "Who you marry and how the two of you handle money together will shape your financial life as much as almost any investment decision you make. But finances are often an afterthought in a marriage.\n\nIn this video, I walk t",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCDXTQ8nWmx_EhZ2v-kp7QxA",
           "is_mock": false,
           "date_str": "09-13",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 54,
-          "reason": "讨论婚姻与财务规划，属生活理财建议，无市场多空信号",
-          "advice": "重视家庭财务沟通与规划",
+          "confidence": 58,
+          "power": 53,
+          "reason": "讨论婚姻与财务规划，属理财教育，无市场多空指向",
+          "advice": "重视伴侣财务沟通与规划",
           "engine": "deepseek"
         }
       ]
@@ -937,16 +937,34 @@
         "active": true
       },
       "aggregate": {
-        "kol_sentiment": "多头阵营",
+        "kol_sentiment": "轻度偏多",
         "kol_color": "bull",
-        "bull_count": 2,
+        "bull_count": 1,
         "bear_count": 0,
-        "neutral_count": 1,
-        "avg_confidence": 64,
-        "avg_power": 59,
-        "battle_text": "2多 vs 0空 vs 1中性"
+        "neutral_count": 2,
+        "avg_confidence": 62,
+        "avg_power": 53,
+        "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
+        {
+          "title": "15 Side Hustles You Can Start From Home (A Lawyer's Picks)",
+          "original_title": "15 Side Hustles You Can Start From Home (A Lawyer's Picks)",
+          "link": "https://www.youtube.com/watch?v=Uutd1ssUsLE",
+          "published": "2026-12-17T16:15:16+00:00",
+          "summary": "Get your free domain, business email and business phone number: https://www.northwestregisteredagent.com/free-identity-erika\n\nWant to make extra money without leaving the house? As a lawyer, I'll walk you through 15 side",
+          "lang": "英文",
+          "source": "youtube_rss",
+          "source_channel_id": "UCoSw1rKMkCbwzKpkC0OjRKA",
+          "is_mock": false,
+          "date_str": "12-17",
+          "sentiment": "中性",
+          "confidence": 60,
+          "power": 55,
+          "reason": "内容为副业赚钱技巧分享，属理财教育，无明确多空市场信号",
+          "advice": "可参考副业思路，谨慎投入",
+          "engine": "deepseek"
+        },
         {
           "title": "LLC vs. Sole Proprietorship",
           "original_title": "LLC vs. Sole Proprietorship",
@@ -954,15 +972,15 @@
           "published": "2026-12-14T14:15:36+00:00",
           "summary": "Get your free domain, business email and business phone number: https://www.northwestregisteredagent.com/free-identity-erika\n\nShould you form an LLC or stay a sole proprietor? As a lawyer, I'll give you 4 quick questions",
           "lang": "英文",
-          "source": "verified_cache",
+          "source": "youtube_rss",
           "source_channel_id": "UCoSw1rKMkCbwzKpkC0OjRKA",
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 54,
-          "reason": "内容为LLC与个体户法律形式科普，无市场方向判断",
-          "advice": "按需选择企业形式，非交易信号",
+          "confidence": 58,
+          "power": 43,
+          "reason": "讲解LLC与个体户选择，属法律税务科普，不涉及市场方向",
+          "advice": "创业前咨询专业意见",
           "engine": "deepseek"
         },
         {
@@ -972,33 +990,15 @@
           "published": "2026-12-12T18:55:59+00:00",
           "summary": "You don’t need to be rich to invest.\nYou just need to start.\n\nSo I created a free 4-day investing workshop:\n• Open your first account\n• Learn how investing actually makes money\n• Know exactly what to buy\n• Avoid the bigg",
           "lang": "英文",
-          "source": "verified_cache",
+          "source": "youtube_rss",
           "source_channel_id": "UCoSw1rKMkCbwzKpkC0OjRKA",
           "is_mock": false,
           "date_str": "12-12",
           "sentiment": "多头",
-          "confidence": 68,
-          "power": 63,
-          "reason": "鼓励普通人开始投资，传递长期参与市场的积极信号",
-          "advice": "可小额起步，长期定投布局",
-          "engine": "deepseek"
-        },
-        {
-          "title": "Last chance to join: my free 4 Day Investing Workshop starts Monday!",
-          "original_title": "Last chance to join: my free 4 Day Investing Workshop starts Monday!",
-          "link": "https://www.youtube.com/shorts/yxfjsLn0H2w",
-          "published": "2026-12-12T15:58:47+00:00",
-          "summary": "Last chance to join: my free 4 Day Investing Workshop starts Monday! Go to erika.com/invest to grab your spot! ♥️\n\nHere’s what we’re covering each day:\n\nDAY 1: Why you need to invest (and step-by-step on opening an accou",
-          "lang": "英文",
-          "source": "verified_cache",
-          "source_channel_id": "UCoSw1rKMkCbwzKpkC0OjRKA",
-          "is_mock": false,
-          "date_str": "12-12",
-          "sentiment": "多头",
-          "confidence": 65,
+          "confidence": 70,
           "power": 62,
-          "reason": "推广免费投资课程，倡导开户入市，情绪偏积极",
-          "advice": "学习后小仓位试水，控制风险",
+          "reason": "鼓励普通人开始投资，传递长期看多与入市信号",
+          "advice": "小额起步，长期定投",
           "engine": "deepseek"
         }
       ]
@@ -1023,8 +1023,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 63,
-        "avg_power": 58,
+        "avg_confidence": 62,
+        "avg_power": 51,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -1041,9 +1041,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 58,
-          "reason": "内容聚焦失业率统计盲区，属客观科普复盘，未释放明确多空方向",
-          "advice": "关注就业数据细节，暂不操作",
+          "power": 44,
+          "reason": "讨论失业率统计盲区，属客观科普复盘，未释放明确多空方向",
+          "advice": "关注就业数据细节，勿追涨杀跌",
           "engine": "deepseek"
         },
         {
@@ -1058,10 +1058,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "空头",
-          "confidence": 70,
+          "confidence": 68,
           "power": 62,
-          "reason": "K型经济暗示分化加剧，失业与AI股收益并存，消费承压风险上升",
-          "advice": "控制消费支出，保留现金防御",
+          "reason": "K型经济分化、失业与AI股收益并存，暗示消费承压与结构风险",
+          "advice": "控制消费支出，保留现金缓冲",
           "engine": "deepseek"
         },
         {
@@ -1077,9 +1077,9 @@
           "date_str": "12-15",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 54,
-          "reason": "职场休息与健康话题，属个人理财生活建议，无市场多空指向",
-          "advice": "关注自身现金流，理性规划",
+          "power": 47,
+          "reason": "职场休假与健康话题，偏个人理财建议，无市场多空指向",
+          "advice": "规划休假，保持工作生活平衡",
           "engine": "deepseek"
         }
       ]
@@ -1105,7 +1105,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 63,
-        "avg_power": 51,
+        "avg_power": 53,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -1116,14 +1116,14 @@
           "published": "2026-12-18T12:30:02+00:00",
           "summary": "Open Your Relay Account Today: https://relay.yt.link/K8mJYBC\n\nRelay is a financial technology company and is not an FDIC-insured bank. Banking services provided by Thread Bank, Member FDIC.\n@RelayFinancial #RelayPartner\n",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCT3EznhW_CNFcfOlyDNTLLw",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 45,
-          "reason": "标题暗示特朗普政策将改变房贷，但摘要为赞助推广，缺乏具体多空依据",
+          "confidence": 62,
+          "power": 51,
+          "reason": "标题暗示特朗普政策将改变房贷，但摘要为赞助推广，缺乏实质多空依据",
           "advice": "关注政策细节，暂不操作",
           "engine": "deepseek"
         },
@@ -1134,15 +1134,15 @@
           "published": "2026-12-16T12:30:03+00:00",
           "summary": "Gusto: Get 3-months FREE when you run your first payroll at http://gusto.com/MINDSET\n*This is an advertiser. Minority Mindset is paid by this company.\n\n\n✅ Watch my FREE Investing Presentation and get Market Briefs (my fr",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCT3EznhW_CNFcfOlyDNTLLw",
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 43,
-          "reason": "标题提及2027计划需提前准备，但内容为广告推广，方向不明",
-          "advice": "等待实质政策信息再决策",
+          "confidence": 60,
+          "power": 44,
+          "reason": "提及2027年计划需提前准备，但内容为广告推广，方向不明",
+          "advice": "观望政策落地，谨慎布局",
           "engine": "deepseek"
         },
         {
@@ -1152,15 +1152,15 @@
           "published": "2026-12-14T12:30:02+00:00",
           "summary": "Tello Mobile: Wireless plans from $5 to $25 a month on America’s largest 5G network. Build your own plan here: https://tello.com/?utm_source=partner&amp;utm_medium=cpc&amp;utm_campaign=MinorityMindset&amp;src=partner&amp",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCT3EznhW_CNFcfOlyDNTLLw",
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 67,
+          "confidence": 68,
+          "power": 66,
           "reason": "标题称全球悄然抛售美元并转向其他资产，美元走弱信号偏空",
-          "advice": "适度减持美元资产，分散配置",
+          "advice": "减持美元资产，分散配置",
           "engine": "deepseek"
         }
       ]
@@ -1185,8 +1185,8 @@
         "bull_count": 0,
         "bear_count": 0,
         "neutral_count": 3,
-        "avg_confidence": 62,
-        "avg_power": 54,
+        "avg_confidence": 56,
+        "avg_power": 50,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -1203,9 +1203,9 @@
           "date_str": "11-14",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 52,
-          "reason": "内容为个人理财理念与广告推广，无明确市场多空信号",
-          "advice": "内容非交易信号，谨慎参考",
+          "power": 50,
+          "reason": "内容为个人理财理念与广告推广，未涉及具体市场多空信号",
+          "advice": "仅作理念参考，勿据此操作",
           "engine": "deepseek"
         },
         {
@@ -1220,10 +1220,10 @@
           "is_mock": false,
           "date_str": "08-13",
           "sentiment": "中性",
-          "confidence": 65,
-          "power": 54,
-          "reason": "强调心态与价值认知，属投资心理鸡汤，无多空指向",
-          "advice": "仅作心态参考，勿据此操作",
+          "confidence": 55,
+          "power": 45,
+          "reason": "强调心态与价值认知，无明确看涨或看跌市场判断",
+          "advice": "保持理性，避免情绪化交易",
           "engine": "deepseek"
         },
         {
@@ -1238,10 +1238,10 @@
           "is_mock": false,
           "date_str": "07-30",
           "sentiment": "中性",
-          "confidence": 62,
-          "power": 58,
-          "reason": "感恩与丰盛心态类励志内容，不涉及具体资产或市场判断",
-          "advice": "非交易依据，保持理性",
+          "confidence": 55,
+          "power": 55,
+          "reason": "感恩与丰盛心态分享，属心理建设内容，无多空指向",
+          "advice": "关注心态管理，不构成交易依据",
           "engine": "deepseek"
         }
       ]
@@ -1266,8 +1266,8 @@
         "bull_count": 0,
         "bear_count": 3,
         "neutral_count": 0,
-        "avg_confidence": 78,
-        "avg_power": 68,
+        "avg_confidence": 80,
+        "avg_power": 75,
         "battle_text": "0多 vs 3空 vs 0中性"
       },
       "items": [
@@ -1278,15 +1278,15 @@
           "published": "2026-12-16T21:24:49+00:00",
           "summary": "Join our Investing Community: https://www.patreon.com/ClearValueInvesting\n⭐ See What I'm Investing In\n⭐ Trade Alerts\n⭐ Get Your Questions Answered\n⭐ Join Our Private Chatroom\n⭐ Exclusive Content About Markets\n\n📘 My Book ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCigUBIf-zt_DA6xyOQtq2WA",
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "空头",
           "confidence": 80,
-          "power": 72,
-          "reason": "警示美国国债失控且2027年更糟，财政风险压制风险资产",
-          "advice": "减持高估值资产，增配防御",
+          "power": 75,
+          "reason": "警示美国国债失控且2027年更糟，财政风险升温压制风险资产",
+          "advice": "减持高估值资产，增配避险品种",
           "engine": "deepseek"
         },
         {
@@ -1296,14 +1296,14 @@
           "published": "2026-12-11T21:17:10+00:00",
           "summary": "Join our Investing Community: https://www.patreon.com/ClearValueInvesting\n⭐ See What I'm Investing In\n⭐ Trade Alerts\n⭐ Get Your Questions Answered\n⭐ Join Our Private Chatroom\n⭐ Exclusive Content About Markets\n\n📘 My Book ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCigUBIf-zt_DA6xyOQtq2WA",
           "is_mock": false,
           "date_str": "12-11",
           "sentiment": "空头",
           "confidence": 78,
-          "power": 70,
-          "reason": "强调通胀比预期更严重且未结束，紧缩压力利空估值",
+          "power": 73,
+          "reason": "强调通胀比预期更严重且未结束，货币紧缩预期升温",
           "advice": "控制仓位，关注抗通胀资产",
           "engine": "deepseek"
         },
@@ -1314,15 +1314,15 @@
           "published": "2026-12-10T00:45:30+00:00",
           "summary": "Join our Investing Community: https://www.patreon.com/ClearValueInvesting\n⭐ See What I'm Investing In\n⭐ Trade Alerts\n⭐ Get Your Questions Answered\n⭐ Join Our Private Chatroom\n⭐ Exclusive Content About Markets\n\n📘 My Book ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCigUBIf-zt_DA6xyOQtq2WA",
           "is_mock": false,
           "date_str": "12-10",
           "sentiment": "空头",
-          "confidence": 76,
-          "power": 64,
-          "reason": "预判2027年利率继续走高，流动性收紧压制股市估值",
-          "advice": "降低杠杆，等待利率见顶",
+          "confidence": 82,
+          "power": 77,
+          "reason": "预计2027年利率继续上行，流动性收紧利空股债估值",
+          "advice": "降低杠杆，缩短久期配置",
           "engine": "deepseek"
         }
       ]
@@ -1347,7 +1347,7 @@
         "bull_count": 0,
         "bear_count": 2,
         "neutral_count": 1,
-        "avg_confidence": 71,
+        "avg_confidence": 72,
         "avg_power": 58,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
@@ -1365,9 +1365,9 @@
           "date_str": "12-15",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 45,
-          "reason": "标题含买入与卖出ETF的对比，属策略性选基建议，多空混杂",
-          "advice": "按估值筛选，勿追涨杀跌",
+          "power": 46,
+          "reason": "ETF买卖建议属选品观点，未明确指向大盘方向，多空信号混杂",
+          "advice": "关注其逻辑，勿盲目跟单",
           "engine": "deepseek"
         },
         {
@@ -1382,10 +1382,10 @@
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 62,
-          "reason": "华尔街削减科技仓位、抛售AI股，资金转向防御，短期承压",
-          "advice": "减仓AI高估值，关注轮动",
+          "confidence": 74,
+          "power": 63,
+          "reason": "华尔街削减科技仓位、转向其他板块，AI资金流出构成短期压力",
+          "advice": "减持高估AI股，转向防御",
           "engine": "deepseek"
         },
         {
@@ -1401,9 +1401,9 @@
           "date_str": "12-12",
           "sentiment": "空头",
           "confidence": 80,
-          "power": 68,
-          "reason": "警示12月暴跌、特斯拉巨亏、银行连跌、加息，风险信号密集",
-          "advice": "控制仓位，保留现金等企稳",
+          "power": 66,
+          "reason": "提及暴跌、银行连跌、加息与英伟达回吐，风险信号密集",
+          "advice": "控制仓位，等待恐慌释放",
           "engine": "deepseek"
         }
       ]
@@ -1429,7 +1429,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 60,
-        "avg_power": 45,
+        "avg_power": 46,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -1440,15 +1440,15 @@
           "published": "2026-12-13T12:23:36+00:00",
           "summary": "Thanks for everything, Warren. We'll miss you.\n\n★ ★  THE NEW MONEY STRATEGY  ★ ★\nOrder Link: https://thenewmoneystrategy.my.canva.site/preorder\n\n★ ★  LEARN TO INVEST  ★ ★\nGet started investing on the right foot with our ",
           "lang": "英文",
-          "source": "verified_cache",
+          "source": "youtube_rss",
           "source_channel_id": "UCvSXMi2LebwJEM1s4bz5IBA",
           "is_mock": false,
           "date_str": "12-13",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 42,
-          "reason": "巴菲特退休致敬内容，属纪念性复盘，未给出明确多空判断",
-          "advice": "观望为主，勿据此操作",
+          "power": 53,
+          "reason": "回顾巴菲特投资遗产，属纪念性复盘，未给出明确多空方向",
+          "advice": "观望为主，勿据此交易",
           "engine": "deepseek"
         },
         {
@@ -1458,15 +1458,15 @@
           "published": "2026-11-29T11:57:50+00:00",
           "summary": "Sign up to Simply Wall St for free through my link, with no credit card required. Note: Black Friday pricing for 2026 has finished.\nAnalysis of VOO vs IVV ETFs: https://goto.simplywall.st/k462Oz\nAI Picks and Shovels Watc",
           "lang": "英文",
-          "source": "verified_cache",
+          "source": "youtube_rss",
           "source_channel_id": "UCvSXMi2LebwJEM1s4bz5IBA",
           "is_mock": false,
           "date_str": "11-29",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 43,
-          "reason": "AI交易进入未知领域，提示风险但未明确看空，多空混杂",
-          "advice": "控制仓位，谨慎追高AI",
+          "power": 44,
+          "reason": "称AI交易进入未知领域，提示不确定性但未明确看空",
+          "advice": "控制AI仓位，等待信号",
           "engine": "deepseek"
         },
         {
@@ -1476,15 +1476,15 @@
           "published": "2026-11-14T12:44:29+00:00",
           "summary": "Use my Simply Wall St Screener for recent IPO stocks that are undervalued for free: https://goto.simplywall.st/B53Zay\nOr use my Simply Wall St Watchlist to track recent IPO stocks that are undervalued for free: https://g",
           "lang": "英文",
-          "source": "verified_cache",
+          "source": "youtube_rss",
           "source_channel_id": "UCvSXMi2LebwJEM1s4bz5IBA",
           "is_mock": false,
           "date_str": "11-14",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 50,
-          "reason": "讨论Anthropic与OpenAI IPO真相，偏信息解读，无明确方向",
-          "advice": "关注IPO定价，暂不参与",
+          "power": 43,
+          "reason": "讨论Anthropic与OpenAI IPO真相，偏信息分享无明确多空",
+          "advice": "关注IPO定价，谨慎参与",
           "engine": "deepseek"
         }
       ]
@@ -1509,8 +1509,8 @@
         "bull_count": 0,
         "bear_count": 2,
         "neutral_count": 1,
-        "avg_confidence": 66,
-        "avg_power": 58,
+        "avg_confidence": 71,
+        "avg_power": 61,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -1521,15 +1521,15 @@
           "published": "2026-12-18T21:08:15+00:00",
           "summary": "Stocks Phase Analysis (Free Tool): https://stocksimplifier.com/yt/mu\n\nPeter Lynch's great book One Up On Wall Street explains why Micron's stock is not as cheap as it looks\n\n📊 TIMESTAMPS:\n00:00 Micron's Surprising Valuat",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCs60_Z83HU76uygzHRQl0kA",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "空头",
-          "confidence": 68,
-          "power": 57,
-          "reason": "质疑美光估值便宜假象，暗示周期股陷阱，偏谨慎",
-          "advice": "暂不抄底，等财报验证",
+          "confidence": 72,
+          "power": 67,
+          "reason": "标题质疑美光估值便宜是假象，暗示周期股陷阱，偏空",
+          "advice": "谨慎追高，等待周期底部确认",
           "engine": "deepseek"
         },
         {
@@ -1539,15 +1539,15 @@
           "published": "2026-12-15T14:00:21+00:00",
           "summary": "Stocks Phase Analysis (Free Tool): https://stocksimplifier.com/yt/nflx\n\nNetflix stock is in free fall. What caused the drop, are the problems fixable, and are shares a buy, sell, or hold?\n\n📊 TIMESTAMPS:\n00:00 Netflix Sto",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCs60_Z83HU76uygzHRQl0kA",
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 61,
+          "confidence": 78,
+          "power": 69,
           "reason": "奈飞股价自由落体，问题能否修复存疑，风险主导",
-          "advice": "观望为主，勿盲目接飞刀",
+          "advice": "暂不抄底，观察基本面企稳",
           "engine": "deepseek"
         },
         {
@@ -1557,15 +1557,15 @@
           "published": "2026-12-11T18:00:32+00:00",
           "summary": "Stocks Phase Analysis (Free Tool): https://stocksimplifier.com/yt/iren\n\nIREN stock has crashed 81%. Is it a generational opportunity or a value trap? Brian Stoffel and I run it through our full analysis.\n\n📊 TIMESTAMPS:\n0",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCs60_Z83HU76uygzHRQl0kA",
           "is_mock": false,
           "date_str": "12-11",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 57,
-          "reason": "IREN暴跌81%后多空并存，机会与价值陷阱待辨",
-          "advice": "小仓位试探，严控风险",
+          "confidence": 65,
+          "power": 48,
+          "reason": "IREN暴跌81%后多空并存，机会与价值陷阱待验证",
+          "advice": "小仓位试探，严格止损",
           "engine": "deepseek"
         }
       ]
@@ -1591,7 +1591,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 63,
-        "avg_power": 49,
+        "avg_power": 57,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -1608,9 +1608,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 45,
-          "reason": "标题仅提传闻撬动美股，未明示方向，多空信息不足",
-          "advice": "观望为主，待消息确认",
+          "power": 58,
+          "reason": "标题仅提及传闻撬动美股，方向未明，缺乏明确多空信息",
+          "advice": "观望为主，等待消息确认",
           "engine": "deepseek"
         },
         {
@@ -1626,9 +1626,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 42,
-          "reason": "三件大事未披露具体内容，方向不明，属事件预告",
-          "advice": "关注事件落地再决策",
+          "power": 49,
+          "reason": "提及三件大事但未披露内容，多空方向不明，属预告性质",
+          "advice": "关注后续解读，暂不操作",
           "engine": "deepseek"
         },
         {
@@ -1644,9 +1644,9 @@
           "date_str": "12-15",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 62,
-          "reason": "牛市仅剩最后一搏且考验临近，暗示见顶风险升温",
-          "advice": "逢高减仓，严控回撤",
+          "power": 64,
+          "reason": "牛市仅剩最后一搏且考验临近，暗示上涨动能衰竭与回调风险",
+          "advice": "逢高减仓，控制回撤风险",
           "engine": "deepseek"
         }
       ]
@@ -1671,7 +1671,7 @@
         "bull_count": 1,
         "bear_count": 0,
         "neutral_count": 2,
-        "avg_confidence": 63,
+        "avg_confidence": 65,
         "avg_power": 59,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
@@ -1683,15 +1683,15 @@
           "published": "2026-12-19T00:28:31+00:00",
           "summary": "加入阳光财经会员，查看及时成交记录，完整连续。每个月还会定期推出会员视频，解答会员提问。https://www.youtube.com/channel/UC2I5em6UyBpQiO-8ZW0nV3w/join\nIBKR不止是大券商，还免费提供分析师TIPRANKS一致数据。\nhttps://www.interactivebrokers.com/mkt/?src=sunnyfinance6&amp;url=%2Fcn%2Fwhyib%2",
           "lang": "中文（繁体）",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC2I5em6UyBpQiO-8ZW0nV3w",
           "is_mock": false,
           "date_str": "12-19",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 56,
-          "reason": "标题仅设问圣诞行情是否到来，未给出明确方向，属观望式复盘",
-          "advice": "等待量能确认再定方向",
+          "power": 57,
+          "reason": "标题以设问探讨圣诞行情，多空未明，摘要为会员推广无实质观点",
+          "advice": "观望为主，等待方向确认",
           "engine": "deepseek"
         },
         {
@@ -1701,15 +1701,15 @@
           "published": "2026-12-18T00:24:34+00:00",
           "summary": "加入阳光财经会员，查看及时成交记录，完整连续。每个月还会定期推出会员视频，解答会员提问。https://www.youtube.com/channel/UC2I5em6UyBpQiO-8ZW0nV3w/join\nIBKR不止是大券商，还免费提供分析师TIPRANKS一致数据。\nhttps://www.interactivebrokers.com/mkt/?src=sunnyfinance6&amp;url=%2Fcn%2Fwhyib%2",
           "lang": "中文（繁体）",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC2I5em6UyBpQiO-8ZW0nV3w",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 63,
-          "reason": "标题称当日涨得目瞪口呆，暗示强势上涨与情绪亢奋，偏多",
-          "advice": "顺势持有，警惕追高",
+          "power": 67,
+          "reason": "标题称当日大涨令人惊讶，情绪偏乐观，但摘要无具体数据支撑",
+          "advice": "顺势轻仓参与，注意追高风险",
           "engine": "deepseek"
         },
         {
@@ -1719,15 +1719,15 @@
           "published": "2026-12-17T00:12:18+00:00",
           "summary": "加入阳光财经会员，查看及时成交记录，完整连续。每个月还会定期推出会员视频，解答会员提问。https://www.youtube.com/channel/UC2I5em6UyBpQiO-8ZW0nV3w/join\nIBKR不止是大券商，还免费提供分析师TIPRANKS一致数据。\nhttps://www.interactivebrokers.com/mkt/?src=sunnyfinance6&amp;url=%2Fcn%2Fwhyib%2",
           "lang": "中文（繁体）",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC2I5em6UyBpQiO-8ZW0nV3w",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 58,
-          "reason": "半导体上涨但标题质疑是曙光还是回光返照，多空并存",
-          "advice": "观察板块持续性再介入",
+          "confidence": 65,
+          "power": 53,
+          "reason": "半导体上涨但质疑是曙光还是回光返照，多空观点并存",
+          "advice": "观察量能，暂不重仓介入",
           "engine": "deepseek"
         }
       ]
@@ -1752,8 +1752,8 @@
         "bull_count": 0,
         "bear_count": 2,
         "neutral_count": 1,
-        "avg_confidence": 69,
-        "avg_power": 64,
+        "avg_confidence": 73,
+        "avg_power": 60,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -1769,10 +1769,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "空头",
-          "confidence": 75,
-          "power": 71,
-          "reason": "标题直指美股进入熊市、求职黑幕，市场情绪偏悲观",
-          "advice": "控制仓位，等待反弹信号",
+          "confidence": 78,
+          "power": 66,
+          "reason": "标题直言美股进入熊市并追问反弹时点，市场情绪偏悲观",
+          "advice": "控制仓位，等待右侧信号",
           "engine": "deepseek"
         },
         {
@@ -1787,9 +1787,9 @@
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 54,
-          "reason": "英伟达让利与甲骨文财报不错多空混杂，缺乏明确方向",
+          "confidence": 62,
+          "power": 44,
+          "reason": "英伟达让利与甲骨文财报不错多空交织，属客观复盘",
           "advice": "观望为主，关注财报细节",
           "engine": "deepseek"
         },
@@ -1805,10 +1805,10 @@
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 69,
-          "reason": "英伟达遭华尔街算计、美联储加息放水并存，风险警示明显",
-          "advice": "谨慎持仓，防范波动风险",
+          "confidence": 80,
+          "power": 72,
+          "reason": "称英伟达必须死、华尔街算计，并质疑美联储政策矛盾",
+          "advice": "回避高估值科技股，降低风险",
           "engine": "deepseek"
         }
       ]
@@ -1834,7 +1834,7 @@
         "bear_count": 2,
         "neutral_count": 1,
         "avg_confidence": 75,
-        "avg_power": 65,
+        "avg_power": 67,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -1851,9 +1851,9 @@
           "date_str": "12-07",
           "sentiment": "空头",
           "confidence": 85,
-          "power": 71,
+          "power": 77,
           "reason": "直指美股为全球最大刚性泡沫，存量博弈残酷，警示资金外流风险",
-          "advice": "减仓美股，增配防御资产",
+          "advice": "减持美股，增配防御资产",
           "engine": "deepseek"
         },
         {
@@ -1869,9 +1869,9 @@
           "date_str": "12-02",
           "sentiment": "空头",
           "confidence": 82,
-          "power": 74,
-          "reason": "认为黄仁勋回归难救市，AI早期泡沫破灭才刚开始，经济周期微妙",
-          "advice": "回避AI高估值，等待出清",
+          "power": 75,
+          "reason": "称AI早期泡沫破灭才刚开始，黄仁勋回归难救市，经济周期微妙",
+          "advice": "回避AI高估值股，控制仓位",
           "engine": "deepseek"
         },
         {
@@ -1886,10 +1886,10 @@
           "is_mock": false,
           "date_str": "11-15",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 52,
-          "reason": "聚焦美国政治变天与台海地缘风险，属宏观事件复盘，多空指向不明",
-          "advice": "关注地缘风险，控制敞口",
+          "confidence": 58,
+          "power": 51,
+          "reason": "聚焦美国政治变天与台海风险，属宏观地缘叙事，未直接指向市场方向",
+          "advice": "关注地缘风险，暂不操作",
           "engine": "deepseek"
         }
       ]
@@ -1914,8 +1914,8 @@
         "bull_count": 1,
         "bear_count": 0,
         "neutral_count": 2,
-        "avg_confidence": 67,
-        "avg_power": 56,
+        "avg_confidence": 63,
+        "avg_power": 55,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -1926,14 +1926,14 @@
           "published": "2026-12-17T23:21:01+00:00",
           "summary": "【前纽约证券交易所分析师Ken创业】美股VIP会员 https://stockwe.com/VIP\n✅1.每天实时正股+期权操作，明确给出买卖点位（买涨做空），盘中实时技术分析解答\n✅2.附送美股大数据 AI量化美股分析工具 https://StockWe.com，监测个股资金进出，华尔街大机构每日千万大额期权订单和暗池大单通道买卖\n✅3.独家资深美股老师一对一实战案例指导，提供专业建议和解套方案（前纽约证券交易所资深分析师Ken）\n✅",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCWyPo32TSKPr8Py7gb7NhYw",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "多头",
-          "confidence": 78,
+          "confidence": 72,
           "power": 71,
-          "reason": "标题强调暴力反弹、315亿潜在买盘与二次见底信号，情绪偏多",
+          "reason": "标题强调暴力反弹、315亿潜在买盘与二次见底信号，偏多情绪明显",
           "advice": "逢低轻仓试多，设好止损",
           "engine": "deepseek"
         },
@@ -1944,15 +1944,15 @@
           "published": "2026-12-16T23:30:23+00:00",
           "summary": "【前纽约证券交易所分析师Ken创业】美股VIP会员 https://stockwe.com/VIP\n✅1.每天实时正股+期权操作，明确给出买卖点位（买涨做空），盘中实时技术分析解答\n✅2.附送美股大数据 AI量化美股分析工具 https://StockWe.com，监测个股资金进出，华尔街大机构每日千万大额期权订单和暗池大单通道买卖\n✅3.独家资深美股老师一对一实战案例指导，提供专业建议和解套方案（前纽约证券交易所资深分析师Ken）\n✅",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCWyPo32TSKPr8Py7gb7NhYw",
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 45,
-          "reason": "量化指标工具介绍偏中性，未给出明确方向性判断",
-          "advice": "观望为主，等待信号确认",
+          "power": 48,
+          "reason": "内容为量化指标工具介绍，未给出明确方向判断，属客观复盘",
+          "advice": "观望为主，待信号确认",
           "engine": "deepseek"
         },
         {
@@ -1962,15 +1962,15 @@
           "published": "2026-12-13T23:00:14+00:00",
           "summary": "【前纽约证券交易所分析师Ken创业】美股VIP会员 https://stockwe.com/VIP\n✅1.每天实时正股+期权操作，明确给出买卖点位（买涨做空），盘中实时技术分析解答\n✅2.附送美股大数据 AI量化美股分析工具 https://StockWe.com，监测个股资金进出，华尔街大机构每日千万大额期权订单和暗池大单通道买卖\n✅3.独家资深美股老师一对一实战案例指导，提供专业建议和解套方案（前纽约证券交易所资深分析师Ken）\n✅",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCWyPo32TSKPr8Py7gb7NhYw",
           "is_mock": false,
           "date_str": "12-13",
           "sentiment": "中性",
-          "confidence": 65,
-          "power": 54,
-          "reason": "同时提及三大机会与三大危机，多空因素并存",
-          "advice": "均衡配置，控制风险敞口",
+          "confidence": 58,
+          "power": 46,
+          "reason": "同时提及三大机会与三大危机，多空因素并存，方向不明",
+          "advice": "均衡配置，控制仓位风险",
           "engine": "deepseek"
         }
       ]
@@ -1995,8 +1995,8 @@
         "bull_count": 0,
         "bear_count": 0,
         "neutral_count": 3,
-        "avg_confidence": 61,
-        "avg_power": 52,
+        "avg_confidence": 58,
+        "avg_power": 50,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -2007,14 +2007,14 @@
           "published": "2026-12-17T23:00:36+00:00",
           "summary": "💰 Enjoy low commission on Interactive Brokers - https://kvli.link/ibkr\n💬 Join my Telegram - https://t.me/kelvinvest\n\nSingapore bank stocks DBS, OCBC and UOB have dropped about 23% from their 2026 highs, so is this the di",
           "lang": "英文/中",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJmaaSJX_PkfUmTuxWbrzLw",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 65,
-          "power": 46,
-          "reason": "银行股自高点跌约23%，探讨是否便宜，属客观复盘而非明确多空",
+          "confidence": 62,
+          "power": 51,
+          "reason": "新加坡银行股自高点跌约23%，标题设问是否便宜，属客观复盘而非明确看空",
           "advice": "观望为主，待估值确认再布局",
           "engine": "deepseek"
         },
@@ -2025,15 +2025,15 @@
           "published": "2026-12-16T23:00:33+00:00",
           "summary": "Sponsor Longbridge (Welcome Rewards) https://kvli.link/longbridge\nJoin my Telegram https://t.me/kelvinvest\n\nHow to plan, track and forecast your dividends in one place with Longbridge Dividend Hub, the new dividend track",
           "lang": "英文/中",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJmaaSJX_PkfUmTuxWbrzLw",
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 54,
-          "reason": "股息规划与追踪工具介绍，偏方法论与赞助推广，无明确多空指向",
-          "advice": "可参考工具，暂不改变仓位",
+          "confidence": 58,
+          "power": 56,
+          "reason": "内容为股息规划与追踪工具介绍，偏方法论与赞助推广，无明确多空方向",
+          "advice": "可借鉴工具，勿据此交易",
           "engine": "deepseek"
         },
         {
@@ -2043,15 +2043,15 @@
           "published": "2026-12-15T23:00:26+00:00",
           "summary": "Sponsor: moomoo SG\n🎁 Sign up - https://kvli.link/moomoo (Code: KELVIN88)\nSearch \"special deposit\" in the moomoo app and key in the code before your first deposit.\n🇲🇾 Moomoo Malaysia - https://kvli.link/moomoomy\n💬 Join my",
           "lang": "英文/中",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJmaaSJX_PkfUmTuxWbrzLw",
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 56,
-          "reason": "假设2027年入市的操作框架分享，属长期策略教育，无即时多空信号",
-          "advice": "借鉴长期配置思路，分批定投",
+          "confidence": 55,
+          "power": 43,
+          "reason": "假设2027年入市的投资策略分享，属长期规划建议，未释放明确多空信号",
+          "advice": "参考长期框架，分批定投为宜",
           "engine": "deepseek"
         }
       ]
@@ -2076,8 +2076,8 @@
         "bull_count": 0,
         "bear_count": 3,
         "neutral_count": 0,
-        "avg_confidence": 73,
-        "avg_power": 64,
+        "avg_confidence": 70,
+        "avg_power": 65,
         "battle_text": "0多 vs 3空 vs 0中性"
       },
       "items": [
@@ -2088,15 +2088,15 @@
           "published": "2026-12-17T19:01:40+00:00",
           "summary": "The Bank of England could raise rates again on Thursday. UK inflation rose to 3.6% in October, its highest in a year, and November’s figure comes out the day before. A narrow majority of economists in the latest Reuters ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC9OIwUcx-Uss7xj7s1P5XGw",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 60,
-          "reason": "英国通胀升至3.6%创一年新高，央行或再加息，利率风险压制资产估值",
-          "advice": "控制久期，减少高估值敞口",
+          "power": 69,
+          "reason": "英国通胀升至3.6%创一年新高，央行或再加息，利率压力利空风险资产",
+          "advice": "控制久期，谨慎追高债券",
           "engine": "deepseek"
         },
         {
@@ -2106,14 +2106,14 @@
           "published": "2026-12-15T18:00:28+00:00",
           "summary": "Hargreaves Lansdown says someone obtained its clients' names, dates of birth, National Insurance numbers and how much they hold. With cyber attacks on the rise and scammers using AI to sound convincing, what could they d",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC9OIwUcx-Uss7xj7s1P5XGw",
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "空头",
-          "confidence": 78,
-          "power": 69,
-          "reason": "客户姓名、生日、国民保险号及持仓泄露，AI诈骗风险上升，账户安全承压",
+          "confidence": 68,
+          "power": 60,
+          "reason": "券商数据泄露涉及姓名、税号与持仓，账户安全风险上升，情绪偏空",
           "advice": "立即改密并开启双重验证",
           "engine": "deepseek"
         },
@@ -2124,15 +2124,15 @@
           "published": "2026-12-12T12:00:00+00:00",
           "summary": "Most of us worry about a hacker emptying our investment account. In November 2026, Microsoft and the biggest US banks had outages, and then the Prime Minister said AI was used in a cyber attack on the UK welfare system. ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC9OIwUcx-Uss7xj7s1P5XGw",
           "is_mock": false,
           "date_str": "12-12",
           "sentiment": "空头",
           "confidence": 70,
-          "power": 65,
-          "reason": "微软与美大行系统宕机叠加AI网络攻击，市场恐慌情绪升温，资金避险",
-          "advice": "分散托管，核查账户安全",
+          "power": 66,
+          "reason": "微软与美国大行系统故障叠加AI网络攻击，市场避险情绪升温",
+          "advice": "分散托管，保留现金缓冲",
           "engine": "deepseek"
         }
       ]
@@ -2157,8 +2157,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 62,
-        "avg_power": 51,
+        "avg_confidence": 63,
+        "avg_power": 55,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -2169,15 +2169,15 @@
           "published": "2026-12-18T20:25:44+00:00",
           "summary": "It is NOT your responsibility to create and follow a budget for your partner's finances. They are fully capable of doing that themselves. \n\nNow repeat that to yourself again.\n\n📌 Watch \"I'm In Debt While My Boyfriend Pays",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCSPYNpQ2fHv9HJ-q6MIMaPw",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 55,
-          "reason": "内容聚焦伴侣间财务沟通与个人责任边界，属理财生活方式建议，无明确市场多空指向",
-          "advice": "关注家庭财务分工，理性规划",
+          "confidence": 62,
+          "power": 45,
+          "reason": "聚焦伴侣财务沟通与责任边界，属理财教育内容，无明确市场多空指向",
+          "advice": "理性沟通，明确财务分工",
           "engine": "deepseek"
         },
         {
@@ -2187,15 +2187,15 @@
           "published": "2026-12-18T01:52:38+00:00",
           "summary": "We need to talk about cars...\n\nWhat were once a symbol of optimism and economic prosperity, cars have quickly become a pain point for many Americans today. \n\nWether it's an enormous monthly payment, gas prices, or simply",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCSPYNpQ2fHv9HJ-q6MIMaPw",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "空头",
           "confidence": 68,
-          "power": 57,
-          "reason": "指出汽车从经济繁荣象征变为负担，月供与油价压力凸显消费端承压",
-          "advice": "谨慎评估购车，控制大额负债",
+          "power": 66,
+          "reason": "指出汽车从繁荣象征变为负担，月供油价压力凸显消费端承压",
+          "advice": "审视车贷支出，控制负债",
           "engine": "deepseek"
         },
         {
@@ -2205,15 +2205,15 @@
           "published": "2026-12-17T19:45:31+00:00",
           "summary": "By the end of the year, the burn out is REAL when it comes to managing our finances. We get it. \n\nKara Perez is back to dive into something we know a lot of you are feeling: how to be financially productive when everythi",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCSPYNpQ2fHv9HJ-q6MIMaPw",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 42,
-          "reason": "主题为年末财务压力与减压省钱方法，属个人理财建议，未释放明确多空信号",
-          "advice": "做好预算管理，缓解财务焦虑",
+          "confidence": 60,
+          "power": 55,
+          "reason": "讨论年末财务倦怠与减压省钱方法，偏个人理财建议，无多空信号",
+          "advice": "做好预算，缓解财务焦虑",
           "engine": "deepseek"
         }
       ]
@@ -2238,8 +2238,8 @@
         "bull_count": 0,
         "bear_count": 2,
         "neutral_count": 1,
-        "avg_confidence": 69,
-        "avg_power": 59,
+        "avg_confidence": 67,
+        "avg_power": 60,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -2250,15 +2250,15 @@
           "published": "2026-12-10T19:16:45+00:00",
           "summary": "Support An Independent Maverick By Becoming A Member On Patreon\npatreon.com/TheMaverickOfWallStreet\n\nSupport the channel by becoming a Maverick member On YouTube:\nhttps://www.youtube.com/channel/UCvk0KB4Ue0vfPqvDzjIAwiQ/",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCvk0KB4Ue0vfPqvDzjIAwiQ",
           "is_mock": false,
           "date_str": "12-10",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 48,
-          "reason": "标题提及特朗普施压美联储降息，属政策博弈话题，多空指向不明确",
-          "advice": "关注议息表态，暂不追高",
+          "power": 47,
+          "reason": "标题提及特朗普施压美联储降息，属政策博弈话题，未明确多空方向",
+          "advice": "关注议息节点，暂不追高",
           "engine": "deepseek"
         },
         {
@@ -2268,14 +2268,14 @@
           "published": "2026-12-08T02:33:18+00:00",
           "summary": "Support An Independent Maverick By Becoming A Member On Patreon\npatreon.com/TheMaverickOfWallStreet\n\nSupport the channel by becoming a Maverick member On YouTube:\nhttps://www.youtube.com/channel/UCvk0KB4Ue0vfPqvDzjIAwiQ/",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCvk0KB4Ue0vfPqvDzjIAwiQ",
           "is_mock": false,
           "date_str": "12-08",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 65,
-          "reason": "标题以崩盘前后隐喻市场见顶，空头视角警示风险",
+          "power": 69,
+          "reason": "标题以崩盘前死亡隐喻市场见顶，空头叙事明显，警示风险",
           "advice": "控制仓位，防范回调风险",
           "engine": "deepseek"
         },
@@ -2286,15 +2286,15 @@
           "published": "2026-11-24T01:53:57+00:00",
           "summary": "Support An Independent Maverick By Becoming A Member On Patreon\npatreon.com/TheMaverickOfWallStreet\n\nSupport the channel by becoming a Maverick member On YouTube:\nhttps://www.youtube.com/channel/UCvk0KB4Ue0vfPqvDzjIAwiQ/",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCvk0KB4Ue0vfPqvDzjIAwiQ",
           "is_mock": false,
           "date_str": "11-24",
           "sentiment": "空头",
-          "confidence": 75,
+          "confidence": 70,
           "power": 64,
-          "reason": "标题直指Anthropic IPO存在异常，暗示估值泡沫与风险",
-          "advice": "谨慎参与新股，规避高估值",
+          "reason": "标题称Anthropic IPO存在险恶隐情，暗示估值泡沫与风险",
+          "advice": "回避打新，警惕估值泡沫",
           "engine": "deepseek"
         }
       ]
@@ -2320,7 +2320,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 60,
-        "avg_power": 45,
+        "avg_power": 49,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -2331,15 +2331,15 @@
           "published": "2026-12-18T18:28:24+00:00",
           "summary": "Lessons in Value Investing\nIn this subscriber-requested video, Chuck Carnevale, Co-Founder of FAST Graphs and known as Mr. Valuation, analyzes a selection of stocks while reinforcing the timeless investing principles fro",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJggpN5VY0PWKoOyBBT0R8A",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "中性",
-          "confidence": 62,
-          "power": 51,
-          "reason": "内容为价值投资原则与个股估值分析教学，无明确多空方向",
-          "advice": "学习估值方法，谨慎选股",
+          "confidence": 60,
+          "power": 49,
+          "reason": "内容为价值投资原则复盘与个股分析，未给出明确多空方向",
+          "advice": "学习估值方法，暂不操作",
           "engine": "deepseek"
         },
         {
@@ -2349,14 +2349,14 @@
           "published": "2026-12-11T16:37:27+00:00",
           "summary": "Why do smart investors still make costly mistakes? The answer often has less to do with the stock market and more to do with investor behavior.\n\nClick here to order Chuck and Nathan’s Book:\nhttps://a.co/d/0dbVJkQx\n\n⬇️ Si",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJggpN5VY0PWKoOyBBT0R8A",
           "is_mock": false,
           "date_str": "12-11",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 43,
-          "reason": "聚焦投资者行为偏差与错误复盘，属方法论教育非市场判断",
+          "confidence": 62,
+          "power": 56,
+          "reason": "聚焦投资者行为与常见错误，属教育性内容，无明确市场方向",
           "advice": "反思交易纪律，控制情绪",
           "engine": "deepseek"
         },
@@ -2367,15 +2367,15 @@
           "published": "2026-12-04T19:56:28+00:00",
           "summary": "When should you sell a stock, and when is the smartest move to do nothing? \n\nClick here to order Chuck and Nathan’s Book:\nhttps://a.co/d/0dbVJkQx\n\n⬇️ Sign Up for a 7-Day FREE Trial of FAST Graphs https://www.fastgraphs.c",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJggpN5VY0PWKoOyBBT0R8A",
           "is_mock": false,
           "date_str": "12-04",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 43,
-          "reason": "讨论卖出时机与持有策略，属操作框架教学，多空混杂",
-          "advice": "设定卖出纪律，避免频繁交易",
+          "power": 42,
+          "reason": "讨论卖出时机与持有策略，属方法论分享，多空信号不明确",
+          "advice": "按估值纪律决定买卖",
           "engine": "deepseek"
         }
       ]
@@ -2401,7 +2401,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 66,
-        "avg_power": 56,
+        "avg_power": 60,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -2418,9 +2418,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 47,
-          "reason": "消费税后移体现财税改革谨慎，政策预期偏稳，多空信号均不突出",
-          "advice": "关注政策落地节奏，暂不重仓",
+          "power": 48,
+          "reason": "消费税后移体现财税改革谨慎，政策信号偏中性，无明确多空方向",
+          "advice": "观望政策落地，暂不调整仓位",
           "engine": "deepseek"
         },
         {
@@ -2436,9 +2436,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 55,
-          "reason": "会议简评缺乏明确方向，属客观复盘，未释放显著多空信号",
-          "advice": "等待政策细则，保持观望",
+          "power": 57,
+          "reason": "中央经济工作会议简评未给明确倾向，属客观政策复盘",
+          "advice": "跟踪会议定调，等待细则",
           "engine": "deepseek"
         },
         {
@@ -2454,9 +2454,9 @@
           "date_str": "12-15",
           "sentiment": "空头",
           "confidence": 80,
-          "power": 68,
-          "reason": "经济数据全面转弱且不及预期，增长动能下行，利空风险资产",
-          "advice": "降低仓位，防御为主",
+          "power": 75,
+          "reason": "11月经济数据全面转弱且不及预期，基本面下行压力明显",
+          "advice": "控制仓位，规避顺周期板块",
           "engine": "deepseek"
         }
       ]
@@ -2482,7 +2482,7 @@
         "bear_count": 1,
         "neutral_count": 1,
         "avg_confidence": 70,
-        "avg_power": 59,
+        "avg_power": 63,
         "battle_text": "1多 vs 1空 vs 1中性"
       },
       "items": [
@@ -2499,9 +2499,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 42,
+          "power": 57,
           "reason": "多元资产终局解读，收益曲线与AI CDS多空交织，属框架性复盘",
-          "advice": "观望为主，等待方向确认",
+          "advice": "观望为主，关注曲线信号",
           "engine": "deepseek"
         },
         {
@@ -2516,10 +2516,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "空头",
-          "confidence": 68,
+          "confidence": 70,
           "power": 59,
-          "reason": "标题直指恒指仍有下跌风险，并关注汇控会计选择，防御意味浓",
-          "advice": "控制仓位，谨慎追高港股",
+          "reason": "标题直指恒指仍有下跌风险，并评滙控会计选择，防御意味浓",
+          "advice": "控制仓位，等待风险释放",
           "engine": "deepseek"
         },
         {
@@ -2535,9 +2535,9 @@
           "date_str": "12-17",
           "sentiment": "多头",
           "confidence": 80,
-          "power": 76,
+          "power": 75,
           "reason": "科技股带动反弹，道指止五连跌，费半升近6%，苹果大单利好",
-          "advice": "逢低布局科技龙头，设止损",
+          "advice": "逢低关注科技龙头，设止损",
           "engine": "deepseek"
         }
       ]
@@ -2560,11 +2560,11 @@
         "kol_sentiment": "空头阵营",
         "kol_color": "bear",
         "bull_count": 0,
-        "bear_count": 2,
-        "neutral_count": 1,
-        "avg_confidence": 66,
-        "avg_power": 57,
-        "battle_text": "0多 vs 2空 vs 1中性"
+        "bear_count": 3,
+        "neutral_count": 0,
+        "avg_confidence": 71,
+        "avg_power": 65,
+        "battle_text": "0多 vs 3空 vs 0中性"
       },
       "items": [
         {
@@ -2574,14 +2574,14 @@
           "published": "2026-12-19T06:15:10+00:00",
           "summary": "网友分享自己昆山日结工的经历，一天干15个小时，到手150元，室友竟然活活饿死在出租屋里！ ｜日结大神｜底层 #中国经济 #中国 #时政 #社会 #社会热点 #经济 #财经 #财经资讯 #房价 #中国楼市",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCCeMdcZw1LJsAGKeoYXZw6A",
           "is_mock": false,
           "date_str": "12-19",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 62,
-          "reason": "底层劳工日结150元、室友饿死，反映就业与民生压力，利空消费与经济预期",
+          "power": 67,
+          "reason": "底层劳工困境与饿死事件反映民生压力，社会矛盾或拖累消费与市场信心",
           "advice": "规避内需消费板块，保持谨慎",
           "engine": "deepseek"
         },
@@ -2592,15 +2592,15 @@
           "published": "2026-12-18T20:02:26+00:00",
           "summary": "任剑涛教授激烈拷问：你爹红，你就红？ #中国 #中国经济 #时政 #社会热点 #财经 #财经资讯 #社会 #经济",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCCeMdcZw1LJsAGKeoYXZw6A",
           "is_mock": false,
           "date_str": "12-18",
-          "sentiment": "中性",
-          "confidence": 60,
-          "power": 44,
-          "reason": "教授拷问社会公平与阶层固化，属社会议题讨论，无直接市场多空指向",
-          "advice": "关注政策风向，暂不操作",
+          "sentiment": "空头",
+          "confidence": 68,
+          "power": 61,
+          "reason": "拷问权力世袭与公平问题，制度信任受损，或加剧资本外流担忧",
+          "advice": "降低风险敞口，关注政策风险",
           "engine": "deepseek"
         },
         {
@@ -2610,15 +2610,15 @@
           "published": "2026-12-18T16:22:30+00:00",
           "summary": "抖音一封致人大代表的公开信火了，墙内已删！人大代表跳舞的视频火了，网友却纷纷破防了！ #中国经济 #中国 #时政 #社会热点 #经济 #财经 #社会 #房价 #财经资讯 #中国楼市",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCCeMdcZw1LJsAGKeoYXZw6A",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "空头",
-          "confidence": 68,
-          "power": 66,
-          "reason": "公开信被删、代表跳舞引网友破防，反映舆论与治理信任风险，情绪偏空",
-          "advice": "降低风险敞口，观望为主",
+          "confidence": 75,
+          "power": 68,
+          "reason": "公开信被删与代表跳舞引发舆情反弹，治理信任承压，利空风险偏好",
+          "advice": "控制仓位，防范政策不确定性",
           "engine": "deepseek"
         }
       ]
@@ -2643,8 +2643,8 @@
         "bull_count": 1,
         "bear_count": 1,
         "neutral_count": 1,
-        "avg_confidence": 69,
-        "avg_power": 60,
+        "avg_confidence": 71,
+        "avg_power": 62,
         "battle_text": "1多 vs 1空 vs 1中性"
       },
       "items": [
@@ -2661,9 +2661,9 @@
           "date_str": "12-17",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 62,
+          "power": 64,
           "reason": "报告预测楼价三年连升并破历史高位，新香港人需求与供平过租支撑",
-          "advice": "逢低布局地产股，设止损",
+          "advice": "可逢低布局地产股，控制仓位",
           "engine": "deepseek"
         },
         {
@@ -2678,10 +2678,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 49,
-          "reason": "分析中美AI竞争格局，既提美国缺陷也承认短期差距，属客观复盘",
-          "advice": "关注国产AI链，控制仓位",
+          "confidence": 65,
+          "power": 56,
+          "reason": "看多中国开源AI弯道超车，但承认短期差距拉大，多空因素并存",
+          "advice": "关注AI主题，分批参与",
           "engine": "deepseek"
         },
         {
@@ -2696,10 +2696,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "空头",
-          "confidence": 75,
-          "power": 71,
-          "reason": "指内房以价换量、负财富效应未消，复苏言之过早，消费投资乏力",
-          "advice": "回避内房，等待政策落地",
+          "confidence": 76,
+          "power": 66,
+          "reason": "指内房以价换量、复苏言之过早，负财富效应拖累内需与投资",
+          "advice": "回避内房，等待政策见效",
           "engine": "deepseek"
         }
       ]
@@ -2725,7 +2725,7 @@
         "bear_count": 2,
         "neutral_count": 0,
         "avg_confidence": 75,
-        "avg_power": 66,
+        "avg_power": 67,
         "battle_text": "1多 vs 2空 vs 0中性"
       },
       "items": [
@@ -2742,9 +2742,9 @@
           "date_str": "12-17",
           "sentiment": "空头",
           "confidence": 80,
-          "power": 67,
+          "power": 72,
           "reason": "全球债务破2900万亿，警告国债与AI债双杀，加息风险升温",
-          "advice": "减仓避险，控制杠杆，等风险释放",
+          "advice": "减仓避险，控制杠杆",
           "engine": "deepseek"
         },
         {
@@ -2760,9 +2760,9 @@
           "date_str": "12-16",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 62,
-          "reason": "AI奇点与GPT-6.3突破引发科技热潮，利好AI产业链情绪",
-          "advice": "关注AI龙头，逢回调分批布局",
+          "power": 61,
+          "reason": "AI奇点论与GPT-6.3突破，科技叙事强化，利好AI产业链",
+          "advice": "关注AI龙头，逢低布局",
           "engine": "deepseek"
         },
         {
@@ -2780,7 +2780,7 @@
           "confidence": 75,
           "power": 70,
           "reason": "欧洲依赖美军俄油中国链不可持续，战争通胀军费压力大",
-          "advice": "规避欧洲资产，增配防御板块",
+          "advice": "规避欧股，增配防御资产",
           "engine": "deepseek"
         }
       ]
@@ -2806,7 +2806,7 @@
         "bear_count": 2,
         "neutral_count": 1,
         "avg_confidence": 71,
-        "avg_power": 63,
+        "avg_power": 62,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -2823,9 +2823,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 51,
-          "reason": "仅为节目预告与频道推广，无实质多空观点，属客观信息",
-          "advice": "观望为主，等待实质信号",
+          "power": 52,
+          "reason": "仅为节目预告与观看引导，无实质多空观点",
+          "advice": "观望为主，关注节目内容",
           "engine": "deepseek"
         },
         {
@@ -2841,8 +2841,8 @@
           "date_str": "12-16",
           "sentiment": "空头",
           "confidence": 78,
-          "power": 70,
-          "reason": "港股创年内新低、汇丰累跌30%，成交偏静且美汇强势压制反弹",
+          "power": 64,
+          "reason": "港股创年内新低、汇丰累跌30%，成交偏静且美汇强势",
           "advice": "控制仓位，等待企稳信号",
           "engine": "deepseek"
         },
@@ -2859,9 +2859,9 @@
           "date_str": "12-16",
           "sentiment": "空头",
           "confidence": 75,
-          "power": 68,
-          "reason": "AI算力危机与Nvidia转卖为租加剧恐慌，加息魔咒夹击市场情绪",
-          "advice": "暂不抄底，保留现金观望",
+          "power": 70,
+          "reason": "AI算力危机与Nvidia转卖为租加剧恐慌，加息魔咒夹击",
+          "advice": "暂勿抄底，持币观望",
           "engine": "deepseek"
         }
       ]
@@ -2887,7 +2887,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 56,
-        "avg_power": 50,
+        "avg_power": 49,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -2904,9 +2904,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 53,
-          "reason": "节目仅提示假期港股波幅收窄，并提及长鑫入股中兴，属客观复盘，无明确方向",
-          "advice": "观望为主，留意个股消息",
+          "power": 45,
+          "reason": "标题仅述港股假期波幅窄及长鑫入股中兴，属客观复盘无明确方向",
+          "advice": "观望为主，关注个股消息面",
           "engine": "deepseek"
         },
         {
@@ -2922,9 +2922,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 55,
-          "power": 42,
-          "reason": "仅列节目名称与主持，无具体观点或数据，无法判断多空倾向",
-          "advice": "等待节目内容再决策",
+          "power": 46,
+          "reason": "仅节目预告无实质观点，缺乏多空信息，无法判断方向",
+          "advice": "等待节目内容再作决策",
           "engine": "deepseek"
         },
         {
@@ -2940,9 +2940,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 55,
-          "power": 57,
-          "reason": "重复节目信息，无实质财经观点，属中性资讯播报",
-          "advice": "暂不操作，关注后续解读",
+          "power": 58,
+          "reason": "重复的节目预告，未含任何市场判断或情绪倾向",
+          "advice": "暂不操作，留意后续解读",
           "engine": "deepseek"
         }
       ]
@@ -2967,8 +2967,8 @@
         "bull_count": 3,
         "bear_count": 0,
         "neutral_count": 0,
-        "avg_confidence": 72,
-        "avg_power": 66,
+        "avg_confidence": 74,
+        "avg_power": 68,
         "battle_text": "3多 vs 0空 vs 0中性"
       },
       "items": [
@@ -2985,8 +2985,8 @@
           "date_str": "12-17",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 67,
-          "reason": "中央经济工作会议部署高水平对外开放，政策利好提振市场信心",
+          "power": 65,
+          "reason": "中央经济工作会议部署高水平对外开放，政策利好稳预期，但外部不确定性仍存",
           "advice": "关注开放受益板块，逢低布局",
           "engine": "deepseek"
         },
@@ -3002,10 +3002,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "多头",
-          "confidence": 75,
-          "power": 71,
-          "reason": "绿色低碳转型加速，可再生能源装机占比超六成，产业增长明确",
-          "advice": "配置新能源产业链，中长期持有",
+          "confidence": 76,
+          "power": 70,
+          "reason": "绿色低碳转型推进，可再生能源装机占比超六成，清洁能源产业链优势明显",
+          "advice": "逢低配置新能源龙头，中线持有",
           "engine": "deepseek"
         },
         {
@@ -3020,10 +3020,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "多头",
-          "confidence": 70,
-          "power": 60,
-          "reason": "国补以旧换新政策持续落地，智能消费需求释放驱动产业升级",
-          "advice": "关注消费科技龙头，逢回调买入",
+          "confidence": 74,
+          "power": 69,
+          "reason": "国补以旧换新持续落地，智能家居与外骨骼机器人放量，消费与产业升级共振",
+          "advice": "关注消费科技标的，回调分批买入",
           "engine": "deepseek"
         }
       ]
@@ -3048,8 +3048,8 @@
         "bull_count": 1,
         "bear_count": 2,
         "neutral_count": 0,
-        "avg_confidence": 75,
-        "avg_power": 63,
+        "avg_confidence": 71,
+        "avg_power": 61,
         "battle_text": "1多 vs 2空 vs 0中性"
       },
       "items": [
@@ -3065,10 +3065,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "多头",
-          "confidence": 72,
-          "power": 61,
-          "reason": "标题以见底、机构重启AI放贷、阳线改变信仰等表述释放反弹信号",
-          "advice": "逢低轻仓试多，设好止损",
+          "confidence": 68,
+          "power": 63,
+          "reason": "标题称机构重启AI放贷、一根阳线改变信仰，释放反弹信号",
+          "advice": "关注AI龙头，轻仓试多",
           "engine": "deepseek"
         },
         {
@@ -3083,10 +3083,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "空头",
-          "confidence": 78,
-          "power": 66,
-          "reason": "JPM称市场还不够痛，多机构下调标普目标价，悲观情绪浓厚",
-          "advice": "控制仓位，等待进一步下跌",
+          "confidence": 75,
+          "power": 62,
+          "reason": "JPM称市场还不够痛，多机构下调标普目标价，偏空",
+          "advice": "控制仓位，等待更痛下跌",
           "engine": "deepseek"
         },
         {
@@ -3101,10 +3101,10 @@
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "空头",
-          "confidence": 75,
-          "power": 64,
-          "reason": "买盘稀缺、建议多等几天，显示短期资金承接不足偏谨慎",
-          "advice": "暂缓加仓，观望等待企稳",
+          "confidence": 72,
+          "power": 59,
+          "reason": "买盘稀缺、建议多等几天，短期观望情绪浓厚",
+          "advice": "暂缓买入，等待买盘回归",
           "engine": "deepseek"
         }
       ]
@@ -3130,7 +3130,7 @@
         "bear_count": 2,
         "neutral_count": 1,
         "avg_confidence": 67,
-        "avg_power": 59,
+        "avg_power": 56,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -3141,15 +3141,15 @@
           "published": "2026-12-17T20:47:01+00:00",
           "summary": "请大家帮忙点击👇简简单单点击一下，就是对老李莫大的支持！非常感谢🙏\nIB盈透证券：https://www.interactivebrokers.com/mkt/?src=llwqY&amp;url=%2Fcn%2Fwhyib%2Foverview.php\n\n微牛史上最大福利：12支免费股票（价值高达$3,600）👇\nWebull老李专属邀请链接：https://www.webull.com/k/laolimoney\n- 首次存入$100",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCo2gxyermsLBSCxFHvJs0Zg",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 52,
-          "reason": "账户大涨但标题质疑反转还是逃命，多空混杂且内容偏引流",
-          "advice": "观望为主，勿追高",
+          "power": 48,
+          "reason": "标题称账户大涨但质疑是否逃命反弹，多空混杂且内容以推广为主",
+          "advice": "观望为主，勿追高加仓",
           "engine": "deepseek"
         },
         {
@@ -3159,15 +3159,15 @@
           "published": "2026-12-14T23:59:38+00:00",
           "summary": "免费领取：$1000英伟达+$200现金券👇\n【美国居民】moomoo开户链接：https://j.moomoo.com/00w4kX \n- 开户即享高达8.1%现金年化利息\n- 入金最高可获得价值$1000免费NVDA\n* 加码福利：开户入金额外再送$200交易现金券\n- 还可获得首笔转仓金额3%的现金券（最高$600）\n* 限时大放送，朋友们抓紧时间行动！\n\n【加拿大居民】moomoo开户链接：https://j.moomoo.co",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCo2gxyermsLBSCxFHvJs0Zg",
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "空头",
           "confidence": 68,
-          "power": 60,
-          "reason": "合并事件烂尾属利空，后续走向存不确定性，风险偏高",
-          "advice": "减仓规避，等待明朗",
+          "power": 57,
+          "reason": "合并事件烂尾属利空，后续走向不明，风险偏好下降",
+          "advice": "减仓规避，等待事件明朗",
           "engine": "deepseek"
         },
         {
@@ -3177,15 +3177,15 @@
           "published": "2026-12-10T21:16:41+00:00",
           "summary": "请大家帮忙点击👇简简单单点击一下，就是对老李莫大的支持！非常感谢🙏\nIB盈透证券：https://www.interactivebrokers.com/mkt/?src=llwqY&amp;url=%2Fcn%2Fwhyib%2Foverview.php\n\n微牛史上最大福利：12支免费股票（价值高达$3,600）👇\nWebull老李专属邀请链接：https://www.webull.com/k/laolimoney\n- 首次存入$100",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCo2gxyermsLBSCxFHvJs0Zg",
           "is_mock": false,
           "date_str": "12-10",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 67,
+          "power": 64,
           "reason": "单日血亏6000美元，短期回撤明显，情绪偏悲观",
-          "advice": "控制仓位，严格止损",
+          "advice": "控制仓位，严格止损止盈",
           "engine": "deepseek"
         }
       ]
@@ -3210,8 +3210,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 65,
-        "avg_power": 59,
+        "avg_confidence": 69,
+        "avg_power": 56,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -3228,9 +3228,9 @@
           "date_str": "12-13",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 58,
-          "reason": "标题设问美联储动向与美股转折，未明确方向，属观望引导",
-          "advice": "等待政策信号再定方向",
+          "power": 56,
+          "reason": "标题暗示美联储或有大动作、美股面临关键转折，方向未明，属悬念式研判",
+          "advice": "观望为主，等政策信号明朗",
           "engine": "deepseek"
         },
         {
@@ -3245,9 +3245,9 @@
           "is_mock": false,
           "date_str": "12-06",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 49,
-          "reason": "复盘巴菲特投资生涯，偏投资教育内容，无明确多空指向",
+          "confidence": 70,
+          "power": 42,
+          "reason": "复盘巴菲特五笔投资属投资教育内容，无明确多空指向，偏历史经验分享",
           "advice": "学习长期价值投资思路",
           "engine": "deepseek"
         },
@@ -3263,9 +3263,9 @@
           "is_mock": false,
           "date_str": "11-29",
           "sentiment": "空头",
-          "confidence": 76,
+          "confidence": 75,
           "power": 70,
-          "reason": "类比2018年美股一路跌至平安夜，暗示最糟未到，风险警示明显",
+          "reason": "类比2018年美股一路跌至平安夜，暗示最糟尚未到来，风险警示明显",
           "advice": "控制仓位，防范回调风险",
           "engine": "deepseek"
         }
@@ -3292,7 +3292,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 62,
-        "avg_power": 53,
+        "avg_power": 51,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -3309,9 +3309,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 52,
-          "reason": "标题聚焦外交尴尬场景，属政治花边，未直接指向经济多空因子",
-          "advice": "信息噪音，暂不据此操作",
+          "power": 51,
+          "reason": "内容聚焦外交场景尴尬，未涉及具体经济数据或政策，多空指向不明",
+          "advice": "观望为主，勿据此交易",
           "engine": "deepseek"
         },
         {
@@ -3327,9 +3327,9 @@
           "date_str": "12-15",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 49,
-          "reason": "社会冲突类内容，与资本市场关联弱，缺乏明确多空指向",
-          "advice": "忽略情绪内容，专注基本面",
+          "power": 45,
+          "reason": "社会冲突类视频，与资本市场无直接关联，情绪扰动有限",
+          "advice": "忽略噪音，关注基本面",
           "engine": "deepseek"
         },
         {
@@ -3345,9 +3345,9 @@
           "date_str": "12-15",
           "sentiment": "空头",
           "confidence": 68,
-          "power": 60,
-          "reason": "提及官方全网封杀与舆论骂声，暗示社会情绪紧张、政策风险上升",
-          "advice": "警惕政策风险，控制仓位",
+          "power": 57,
+          "reason": "官方全网封杀暗示舆情风险升温，或压制市场风险偏好",
+          "advice": "控制仓位，警惕情绪冲击",
           "engine": "deepseek"
         }
       ]
@@ -3372,8 +3372,8 @@
         "bull_count": 0,
         "bear_count": 2,
         "neutral_count": 1,
-        "avg_confidence": 69,
-        "avg_power": 60,
+        "avg_confidence": 67,
+        "avg_power": 65,
         "battle_text": "0多 vs 2空 vs 1中性"
       },
       "items": [
@@ -3389,9 +3389,9 @@
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 67,
-          "reason": "全球关税战前景分析偏警示，贸易摩擦升级压制风险偏好",
+          "confidence": 70,
+          "power": 68,
+          "reason": "全球关税战前景分析，贸易摩擦升级预期压制风险偏好",
           "advice": "控制仓位，规避出口链风险",
           "engine": "deepseek"
         },
@@ -3408,9 +3408,9 @@
           "date_str": "12-11",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 44,
-          "reason": "上任两周仅死水微澜，政策影响有限，属客观复盘",
-          "advice": "观望为主，等待政策明朗",
+          "power": 58,
+          "reason": "复盘川普上任两周，死水微澜，多空信号均不明显",
+          "advice": "观望为主，等待方向确认",
           "engine": "deepseek"
         },
         {
@@ -3425,10 +3425,10 @@
           "is_mock": false,
           "date_str": "12-04",
           "sentiment": "空头",
-          "confidence": 75,
-          "power": 70,
-          "reason": "否定印钱对抗路径，暗示货币宽松难解困局且存风险",
-          "advice": "谨慎对待宽松预期，防贬值",
+          "confidence": 72,
+          "power": 69,
+          "reason": "批评印钱对抗关税，暗示货币宽松无效且存贬值风险",
+          "advice": "减持本币资产，增配避险品种",
           "engine": "deepseek"
         }
       ]
@@ -3453,8 +3453,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 67,
-        "avg_power": 59,
+        "avg_confidence": 66,
+        "avg_power": 60,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -3471,9 +3471,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 53,
-          "reason": "内容聚焦AI逻辑与情感科普，未涉及具体市场或个股多空信号",
-          "advice": "观望为主，关注AI主题机会",
+          "power": 58,
+          "reason": "内容为AI逻辑与情感科普，未涉及具体市场或投资标的，多空指向不明",
+          "advice": "仅作科技资讯，暂不操作",
           "engine": "deepseek"
         },
         {
@@ -3489,9 +3489,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 52,
-          "reason": "讨论中美AI竞争与芯片封锁，多空因素交织，缺乏明确交易指向",
-          "advice": "关注芯片板块，谨慎追高",
+          "power": 53,
+          "reason": "讨论中美AI竞争与芯片封锁，多空因素混杂，属科技地缘话题",
+          "advice": "关注芯片链，暂观望",
           "engine": "deepseek"
         },
         {
@@ -3506,10 +3506,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "空头",
-          "confidence": 80,
-          "power": 73,
-          "reason": "标题直指中国经济比预期更惨，强化经济危机叙事，利空情绪明显",
-          "advice": "规避周期股，控制仓位风险",
+          "confidence": 78,
+          "power": 69,
+          "reason": "标题称中国经济比预期更惨，释放经济危机信号，利空风险资产",
+          "advice": "谨慎配置，规避相关敞口",
           "engine": "deepseek"
         }
       ]
@@ -3534,7 +3534,7 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 68,
+        "avg_confidence": 71,
         "avg_power": 52,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
@@ -3551,10 +3551,10 @@
           "is_mock": false,
           "date_str": "12-11",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 64,
-          "reason": "高利率长期维持对资产构成持久压力，加息预期虽缓和但紧缩环境延续",
-          "advice": "控制仓位，防御为主",
+          "confidence": 75,
+          "power": 66,
+          "reason": "美联储长期维持高利率，资产持续承压，市场预期偏谨慎",
+          "advice": "控制仓位，关注利率敏感资产风险",
           "engine": "deepseek"
         },
         {
@@ -3569,10 +3569,10 @@
           "is_mock": false,
           "date_str": "12-09",
           "sentiment": "中性",
-          "confidence": 68,
-          "power": 48,
-          "reason": "提示AI技术突破与商业价值存在认知错配，属风险警示而非明确方向判断",
-          "advice": "甄别现金流，谨慎追高",
+          "confidence": 70,
+          "power": 43,
+          "reason": "AI技术突破与商业价值存在认知错配，多空因素交织",
+          "advice": "精选现金流明确的AI标的",
           "engine": "deepseek"
         },
         {
@@ -3587,10 +3587,10 @@
           "is_mock": false,
           "date_str": "11-17",
           "sentiment": "中性",
-          "confidence": 65,
-          "power": 45,
-          "reason": "客观对比中美市场方法论差异，强调逻辑配置而非多空标签，无明确方向",
-          "advice": "按市场特性差异化配置",
+          "confidence": 68,
+          "power": 48,
+          "reason": "国内外市场方法论差异客观复盘，未明确多空方向",
+          "advice": "全球配置注重逻辑，分散风险",
           "engine": "deepseek"
         }
       ]
@@ -3616,7 +3616,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 64,
-        "avg_power": 54,
+        "avg_power": 61,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -3633,9 +3633,9 @@
           "date_str": "12-15",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 56,
-          "reason": "以2018年历史情境推演2027年布局点，属客观复盘，多空信号混杂",
-          "advice": "观望为主，等待信号确认",
+          "power": 57,
+          "reason": "以2018年历史情境推演2027年布局点，多空并存，属客观复盘",
+          "advice": "对照历史信号，等待确认",
           "engine": "deepseek"
         },
         {
@@ -3650,10 +3650,10 @@
           "is_mock": false,
           "date_str": "12-13",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 60,
-          "reason": "提及升息延续、制造业PMI放缓及库存修正风险，偏空因素占优",
-          "advice": "控制仓位，关注制造业数据",
+          "confidence": 74,
+          "power": 71,
+          "reason": "升息延续、制造业PMI放缓、库存修正风险，估值承压",
+          "advice": "控制仓位，关注库存拐点",
           "engine": "deepseek"
         },
         {
@@ -3669,9 +3669,9 @@
           "date_str": "12-10",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 47,
-          "reason": "聚焦AI供需量化指标与课程推广，未给出明确多空方向",
-          "advice": "跟踪关键指标，暂不操作",
+          "power": 55,
+          "reason": "聚焦AI供需量化指标，未明确方向，偏研究框架分享",
+          "advice": "跟踪关键指标，暂不追高",
           "engine": "deepseek"
         }
       ]
@@ -3697,7 +3697,7 @@
         "bear_count": 3,
         "neutral_count": 0,
         "avg_confidence": 76,
-        "avg_power": 65,
+        "avg_power": 69,
         "battle_text": "0多 vs 3空 vs 0中性"
       },
       "items": [
@@ -3714,9 +3714,9 @@
           "date_str": "12-17",
           "sentiment": "空头",
           "confidence": 80,
-          "power": 68,
-          "reason": "标题直指中国经济继续恶化，并涉地缘政治负面叙事，空头情绪明显",
-          "advice": "谨慎观望，控制仓位风险",
+          "power": 71,
+          "reason": "直指中国经济继续恶化，并唱衰中美会谈成果，宏观与地缘风险偏空",
+          "advice": "控制仓位，规避顺周期资产",
           "engine": "deepseek"
         },
         {
@@ -3732,9 +3732,9 @@
           "date_str": "12-15",
           "sentiment": "空头",
           "confidence": 68,
-          "power": 57,
-          "reason": "聚焦食品安全与监管失守，属社会负面议题，间接压制消费信心",
-          "advice": "回避相关消费板块风险",
+          "power": 60,
+          "reason": "聚焦食品安全与监管失守，反映消费信心受损，情绪面偏负面",
+          "advice": "回避食品消费板块，保持观望",
           "engine": "deepseek"
         },
         {
@@ -3750,9 +3750,9 @@
           "date_str": "12-15",
           "sentiment": "空头",
           "confidence": 82,
-          "power": 71,
-          "reason": "标题强调11月金融数据差，信贷社融走弱，宏观基本面承压",
-          "advice": "降低权益仓位，增配防御资产",
+          "power": 76,
+          "reason": "标题直指11月金融数据很差，信贷社融走弱，流动性预期偏空",
+          "advice": "减仓金融地产，等待政策转向",
           "engine": "deepseek"
         }
       ]
@@ -3778,7 +3778,7 @@
         "bear_count": 2,
         "neutral_count": 0,
         "avg_confidence": 71,
-        "avg_power": 66,
+        "avg_power": 63,
         "battle_text": "1多 vs 2空 vs 0中性"
       },
       "items": [
@@ -3796,8 +3796,8 @@
           "sentiment": "多头",
           "confidence": 62,
           "power": 59,
-          "reason": "标题提及反弹来袭、大空头贝瑞翻多，释放转折信号，但年底行情仍存疑问",
-          "advice": "轻仓试探反弹，严设止损",
+          "reason": "标题提及反弹来袭、大空头贝瑞翻多，情绪边际转暖但转折仍待确认",
+          "advice": "轻仓试探，关注量能确认",
           "engine": "deepseek"
         },
         {
@@ -3813,9 +3813,9 @@
           "date_str": "12-16",
           "sentiment": "空头",
           "confidence": 80,
-          "power": 76,
-          "reason": "辉达破底、外资撤退、内资没信心，缓跌风险与央行应对压力明显",
-          "advice": "降低仓位，规避科技股",
+          "power": 70,
+          "reason": "辉达破底、外资撤退、内资信心不足，缓跌风险与央行应对压力并存",
+          "advice": "控制仓位，回避追高反弹",
           "engine": "deepseek"
         },
         {
@@ -3831,9 +3831,9 @@
           "date_str": "12-15",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 65,
-          "reason": "甲骨文止血但反弹无力，AI缺钱、美股再探底，空头氛围延续",
-          "advice": "观望为主，等待企稳信号",
+          "power": 61,
+          "reason": "甲骨文止血但反弹无力，AI缺钱担忧叠加美股再探底预期",
+          "advice": "保持防御，等待企稳信号",
           "engine": "deepseek"
         }
       ]
@@ -3859,7 +3859,7 @@
         "bear_count": 0,
         "neutral_count": 2,
         "avg_confidence": 66,
-        "avg_power": 59,
+        "avg_power": 51,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -3870,15 +3870,15 @@
           "published": "2026-12-06T04:00:27+00:00",
           "summary": "本期相關圖表/參考資料\n💰2026年12月配息結果 https://bit.ly/TWETFDV-202612\n✅國民ETF績效榜榜單大圖 https://bit.ly/Return202611\n✅國民ETF人氣榜https://bit.ly/TWETF202612\n🇺🇸債券ETF人氣榜https://bit.ly/BOND-ETF202612\n🌎國際ETF人氣榜 https://bit.ly/GlobalETF202612\n\n#感謝神",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC45i13dEfEVac2IEJT_Nr5Q",
           "is_mock": false,
           "date_str": "12-06",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 51,
-          "reason": "标题提及恐慌之月与AI利空，但0050人气破400万显示逢低承接，多空信号混杂",
-          "advice": "观望为主，关注极端情境信号",
+          "power": 43,
+          "reason": "标题提及恐慌之月与AI利空，但0050人气破400万显示逢低承接，多空混杂",
+          "advice": "观望为主，分批低接勿追高",
           "engine": "deepseek"
         },
         {
@@ -3888,15 +3888,15 @@
           "published": "2026-12-02T11:00:10+00:00",
           "summary": "🤓近期台股震盪加劇，很多投資人都在問：AI紅利到盡頭了嗎？現在還能進場嗎？隨著全球科技巨頭持續投入AI基礎建設，從美國的晶片設計、技術創新，到台灣的先進製程、AI伺服器及關鍵零組件，台美科技雙引擎已成為推動AI產業發展的重要力量。\n\n面對全球科技競賽，投資人該如何掌握AI長期成長機會？這一集影片將深入介紹國泰00881與00830，解析台美科技產業優勢，打造科技與半導體雙核心投資布局！\n\n【00881國泰台灣科技龍頭】12月配息時程\n⭐",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC45i13dEfEVac2IEJT_Nr5Q",
           "is_mock": false,
           "date_str": "12-02",
           "sentiment": "多头",
           "confidence": 76,
-          "power": 72,
-          "reason": "强调台美科技双核心布局与AI长期成长机会，属积极推荐配置的看多观点",
-          "advice": "分批布局科技ETF，长期持有",
+          "power": 68,
+          "reason": "强调台美科技双核心布局与AI长期成长机会，属积极推荐组合",
+          "advice": "逢震荡分批布局科技ETF",
           "engine": "deepseek"
         },
         {
@@ -3906,15 +3906,15 @@
           "published": "2026-11-06T13:30:14+00:00",
           "summary": "本期相關圖表/參考資料\n💰2026年11月配息結果 https://bit.ly/TWETFDV-202611-1\n✅國民ETF績效榜榜單大圖 https://bit.ly/Return202610\n✅國民ETF人氣榜https://bit.ly/TWETF202611\n🇺🇸債券ETF人氣榜https://bit.ly/BOND-ETF202611\n🌎國際ETF人氣榜 https://bit.ly/GlobalETF202611\n\n0:",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC45i13dEfEVac2IEJT_Nr5Q",
           "is_mock": false,
           "date_str": "11-06",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 56,
-          "reason": "复盘破纪录暴跌与资金承接，并比较ETF费用战，属客观分析非明确方向判断",
-          "advice": "关注费率优势，逢低择优配置",
+          "power": 42,
+          "reason": "复盘暴跌接盘与费用战，0050胜出属客观分析，未明确方向",
+          "advice": "关注费率优势，长期持有",
           "engine": "deepseek"
         }
       ]
@@ -3939,8 +3939,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 61,
-        "avg_power": 56,
+        "avg_confidence": 62,
+        "avg_power": 54,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -3957,9 +3957,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 50,
-          "reason": "环保回收科普，无多空市场信号，仅涉及罚款风险",
-          "advice": "与投资无关，可忽略",
+          "power": 44,
+          "reason": "环保回收科普，无多空指向，仅涉及罚款与分类",
+          "advice": "与投资无关，无需操作",
           "engine": "deepseek"
         },
         {
@@ -3975,7 +3975,7 @@
           "date_str": "12-16",
           "sentiment": "空头",
           "confidence": 68,
-          "power": 64,
+          "power": 63,
           "reason": "预算黑箱与程序争议，涉政府治理风险，偏负面",
           "advice": "关注政策风险，谨慎观望",
           "engine": "deepseek"
@@ -3992,10 +3992,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "中性",
-          "confidence": 55,
+          "confidence": 58,
           "power": 55,
-          "reason": "企业公关争议，无实质财务影响，属舆情事件",
-          "advice": "影响有限，无需操作",
+          "reason": "企业公关争议，无实质财务影响，多空混杂",
+          "advice": "事件性扰动，暂不操作",
           "engine": "deepseek"
         }
       ]
@@ -4020,8 +4020,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 65,
-        "avg_power": 60,
+        "avg_confidence": 59,
+        "avg_power": 54,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -4037,10 +4037,10 @@
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 56,
-          "reason": "标题以疑问句探讨ABF载板后市，未明确多空立场，属产业议题讨论",
-          "advice": "观望为主，待产业数据明朗",
+          "confidence": 55,
+          "power": 46,
+          "reason": "标题以疑问句讨论ABF载板前景，未明确多空立场，属议题式复盘",
+          "advice": "观望为主，待产业数据确认",
           "engine": "deepseek"
         },
         {
@@ -4055,10 +4055,10 @@
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "空头",
-          "confidence": 78,
+          "confidence": 72,
           "power": 68,
-          "reason": "花旗大幅下调国巨目标价，外资看空MLCC族群，卖压信号明显",
-          "advice": "减码观望，勿逆势抄底",
+          "reason": "花旗大幅下调国巨目标价，MLCC板块承压，机构看空信号明确",
+          "advice": "减仓规避，勿盲目抄底",
           "engine": "deepseek"
         },
         {
@@ -4073,10 +4073,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 57,
-          "reason": "标题为泛泛选股提问，无具体标的与方向，属节目引流性质",
-          "advice": "参考为主，勿盲目跟单",
+          "confidence": 52,
+          "power": 50,
+          "reason": "标题泛问有哪些好股票，内容偏选股教学，未释放明确方向信号",
+          "advice": "参考选股逻辑，谨慎试单",
           "engine": "deepseek"
         }
       ]
@@ -4102,7 +4102,7 @@
         "bear_count": 2,
         "neutral_count": 0,
         "avg_confidence": 71,
-        "avg_power": 66,
+        "avg_power": 60,
         "battle_text": "1多 vs 2空 vs 0中性"
       },
       "items": [
@@ -4119,9 +4119,9 @@
           "date_str": "12-17",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 70,
-          "reason": "标题强调国内刷卡5%回馈，属信用卡优惠利好，吸引消费与办卡",
-          "advice": "可比较回馈规则后择优办卡",
+          "power": 61,
+          "reason": "推荐高回馈信用卡，主打国内刷卡5%回馈，属消费理财利好",
+          "advice": "可研究申请，注意回馈上限",
           "engine": "deepseek"
         },
         {
@@ -4137,9 +4137,9 @@
           "date_str": "12-16",
           "sentiment": "空头",
           "confidence": 68,
-          "power": 66,
-          "reason": "标题指CUBE卡权益改差，属优惠缩水利空，持卡人回馈下降",
-          "advice": "评估权益变化，考虑替代卡",
+          "power": 57,
+          "reason": "标题称CUBE卡权益全面改差，持卡人回馈缩水属利空",
+          "advice": "评估替代卡，减少依赖",
           "engine": "deepseek"
         },
         {
@@ -4155,9 +4155,9 @@
           "date_str": "12-15",
           "sentiment": "空头",
           "confidence": 75,
-          "power": 63,
-          "reason": "标题称今年买0050全赔光，反映台股ETF亏损与市场回撤压力",
-          "advice": "控制仓位，避免追高摊平",
+          "power": 64,
+          "reason": "自述0050投资全数亏损，反映市场回撤与投资风险",
+          "advice": "检视持仓，控制风险敞口",
           "engine": "deepseek"
         }
       ]
@@ -4183,7 +4183,7 @@
         "bear_count": 0,
         "neutral_count": 2,
         "avg_confidence": 64,
-        "avg_power": 54,
+        "avg_power": 61,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -4200,9 +4200,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 47,
-          "reason": "标题称破底强弹千点下影线，但正文多为课程招生，多空信号混杂",
-          "advice": "观望为主，勿追高抢反弹",
+          "power": 58,
+          "reason": "标题问落底与否，破底强弹多空并存，摘要多为课程招生",
+          "advice": "观望为主，等确认落底再动",
           "engine": "deepseek"
         },
         {
@@ -4218,9 +4218,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 49,
-          "reason": "复盘两千点逆转与主力洗盘手法，属客观复盘，未明确方向",
-          "advice": "等待确认信号再行动",
+          "power": 57,
+          "reason": "复盘主力洗盘与破底翻，属客观技术解读，未明确方向",
+          "advice": "识别洗盘信号，勿追高杀低",
           "engine": "deepseek"
         },
         {
@@ -4236,9 +4236,9 @@
           "date_str": "12-15",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 68,
-          "reason": "台股重挫但教授加码台积电、新应材，看好明年上六万点",
-          "advice": "逢低分批布局绩优龙头",
+          "power": 69,
+          "reason": "虽收跌926点，但亿元教授加码台积电并看多至6万点",
+          "advice": "逢低分批布局，控制仓位",
           "engine": "deepseek"
         }
       ]
@@ -4264,7 +4264,7 @@
         "bear_count": 0,
         "neutral_count": 1,
         "avg_confidence": 67,
-        "avg_power": 57,
+        "avg_power": 63,
         "battle_text": "2多 vs 0空 vs 1中性"
       },
       "items": [
@@ -4281,9 +4281,9 @@
           "date_str": "11-28",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 69,
-          "reason": "AI駭客事件推升資安需求，點名資安股具成長題材",
-          "advice": "關注資安龍頭，分批布局",
+          "power": 67,
+          "reason": "标题聚焦AI资安需求激增并推荐相关个股，属主题性看多信号",
+          "advice": "关注资安龙头，逢低分批布局",
           "engine": "deepseek"
         },
         {
@@ -4299,9 +4299,9 @@
           "date_str": "11-18",
           "sentiment": "多头",
           "confidence": 70,
-          "power": 61,
-          "reason": "四大科技巨頭透露AI投資線索，暗示產業成長延續",
-          "advice": "跟隨巨頭布局，逢低買進",
+          "power": 69,
+          "reason": "标题提示下一波AI投资线索，四大科技巨头透露方向，偏多",
+          "advice": "跟踪巨头资本开支，择优配置",
           "engine": "deepseek"
         },
         {
@@ -4317,9 +4317,9 @@
           "date_str": "11-11",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 42,
-          "reason": "拆解操盤手投資方法屬教育內容，未明確看多或看空",
-          "advice": "觀摩策略，勿盲目跟單",
+          "power": 54,
+          "reason": "内容为拆解操盘手投资方法，属客观复盘，未明确多空指向",
+          "advice": "学习思路，谨慎参考不追高",
           "engine": "deepseek"
         }
       ]
@@ -4339,14 +4339,14 @@
         "active": true
       },
       "aggregate": {
-        "kol_sentiment": "轻度偏空",
-        "kol_color": "bear",
+        "kol_sentiment": "均衡拉锯",
+        "kol_color": "neutral",
         "bull_count": 0,
-        "bear_count": 1,
-        "neutral_count": 2,
-        "avg_confidence": 70,
-        "avg_power": 54,
-        "battle_text": "0多 vs 1空 vs 2中性"
+        "bear_count": 0,
+        "neutral_count": 3,
+        "avg_confidence": 67,
+        "avg_power": 52,
+        "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
         {
@@ -4362,9 +4362,9 @@
           "date_str": "12-14",
           "sentiment": "中性",
           "confidence": 70,
-          "power": 50,
-          "reason": "提醒勿用投资还卡债，属风险教育，非直接多空判断",
-          "advice": "先清高息债再谈投资",
+          "power": 48,
+          "reason": "提醒勿用投资偿还高息卡债，属风险教育而非行情判断",
+          "advice": "先还高息债务，再谈投资",
           "engine": "deepseek"
         },
         {
@@ -4379,9 +4379,9 @@
           "is_mock": false,
           "date_str": "12-13",
           "sentiment": "中性",
-          "confidence": 65,
-          "power": 49,
-          "reason": "标题设问AI希望所在，摘要多为券商推广，无明确方向",
+          "confidence": 60,
+          "power": 58,
+          "reason": "标题提及AI希望但摘要为券商推广，无明确多空观点",
           "advice": "关注AI主题，勿盲目追高",
           "engine": "deepseek"
         },
@@ -4396,11 +4396,11 @@
           "source_channel_id": "UCVNqvJSKVl0bsdb15gKUZfg",
           "is_mock": false,
           "date_str": "12-07",
-          "sentiment": "空头",
-          "confidence": 75,
-          "power": 64,
-          "reason": "警示跟单报牌风险，强调赔钱教训，偏防御警示",
-          "advice": "拒绝跟单，独立研究决策",
+          "sentiment": "中性",
+          "confidence": 72,
+          "power": 50,
+          "reason": "警示跟单报牌风险，属投资纪律教育，无明确方向",
+          "advice": "拒绝跟单，坚持独立研究",
           "engine": "deepseek"
         }
       ]
@@ -4426,7 +4426,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 60,
-        "avg_power": 45,
+        "avg_power": 49,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -4437,15 +4437,15 @@
           "published": "2026-12-19T07:30:22+00:00",
           "summary": "最美的不是下雨天\n\n咚咚隆咚搶，睡到懶羊羊！\n明年1/17 前下單，保證年前配送到家！\n\n眠豆腐、芝麻豆腐、眠豆沙、瘦豆沙，都是專人開車送到府，免運費、免樓層費、免安裝費。你不用搬、不用裝，只要負責之後躺好就好。\n\n這次一樣有主委加碼折扣碼，1/2前結帳輸入「gooaye」，眠豆腐、芝麻豆腐、眠豆沙、瘦豆沙可享 95 折。\n明年1 月 17 號前下單，保證年前配送！祝大家睡得好，操作順利。\n官網連結：https://link.sleep",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC23rnlQU_qE3cec9x709peA",
           "is_mock": false,
           "date_str": "12-19",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 47,
-          "reason": "内容为床垫品牌赞助广告，无任何台股多空观点",
-          "advice": "忽略广告，关注节目正片",
+          "power": 50,
+          "reason": "内容为床垫品牌广告与折扣码，无实质投资观点，仅结尾祝操作顺利",
+          "advice": "忽略广告，关注节目正文",
           "engine": "deepseek"
         },
         {
@@ -4455,14 +4455,14 @@
           "published": "2026-12-16T08:41:13+00:00",
           "summary": "吋幾支\n\n現在只要下載 Saily APP，\n在結帳時輸入優惠代碼 [gooaye]，\n\n或透過資訊欄專屬連結：https://saily.com/gooaye\n購買方案即享有 85 折的專屬優惠。\n\n#SailyeSIM\n\n股癌傳送門：https://linktr.ee/gooaye",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC23rnlQU_qE3cec9x709peA",
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 44,
-          "reason": "内容为Saily eSIM赞助推广，未涉及市场方向判断",
+          "power": 54,
+          "reason": "内容为Saily eSIM赞助推广与优惠码，未涉及市场多空判断",
           "advice": "广告信息，不构成操作依据",
           "engine": "deepseek"
         },
@@ -4473,14 +4473,14 @@
           "published": "2026-12-12T07:51:24+00:00",
           "summary": "輸到怕了\n\n本集節目由【NordVPN】贊助\n\n投資要做好風險控管，網路安全也一樣！🔒\n現在前往 https://nordvpn.com/gooaye\n或結帳時輸入股癌的專屬優惠碼【gooaye】\n即可查看 NordVPN 專屬優惠方案，首次購買符合條件還有 30 天退款保證！\n活動詳情與優惠內容請以官方網站公告為準。\n#NordVPN\n\n股癌傳送門：https://linktr.ee/gooaye",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UC23rnlQU_qE3cec9x709peA",
           "is_mock": false,
           "date_str": "12-12",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 46,
-          "reason": "标题提及输到怕了但正文为NordVPN广告，无实质多空信号",
+          "power": 43,
+          "reason": "标题输到怕了暗示谨慎情绪，但正文为NordVPN广告，无明确多空信号",
           "advice": "仅作风险提示，观望为主",
           "engine": "deepseek"
         }
@@ -4506,8 +4506,8 @@
         "bull_count": 1,
         "bear_count": 0,
         "neutral_count": 2,
-        "avg_confidence": 75,
-        "avg_power": 55,
+        "avg_confidence": 65,
+        "avg_power": 51,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -4523,10 +4523,10 @@
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "多头",
-          "confidence": 72,
-          "power": 67,
-          "reason": "推广定期定额与月月配息ETF组合，鼓励长期持有，偏多但含广告",
-          "advice": "可小额定投，勿盲目加码",
+          "confidence": 70,
+          "power": 60,
+          "reason": "推广定期定额与月月配息ETF组合，鼓励长期持有，属偏多理财导向",
+          "advice": "可参考定投策略，分批布局",
           "engine": "deepseek"
         },
         {
@@ -4541,10 +4541,10 @@
           "is_mock": false,
           "date_str": "12-07",
           "sentiment": "中性",
-          "confidence": 80,
-          "power": 42,
-          "reason": "电子支付工具排名与懒人包属客观比较，无多空投资信号",
-          "advice": "仅作消费参考，不涉仓位",
+          "confidence": 60,
+          "power": 47,
+          "reason": "电子支付工具排名与使用懒人包，属消费理财科普，无多空指向",
+          "advice": "仅作工具参考，不涉仓位",
           "engine": "deepseek"
         },
         {
@@ -4559,10 +4559,10 @@
           "is_mock": false,
           "date_str": "11-30",
           "sentiment": "中性",
-          "confidence": 75,
-          "power": 56,
-          "reason": "复盘股灾应对与抄底讨论，多空混杂且偏教育性内容",
-          "advice": "保持纪律，分批而非梭哈",
+          "confidence": 65,
+          "power": 48,
+          "reason": "复盘股灾应对与抄底讨论，多空观点混杂，偏教育性内容",
+          "advice": "大跌时按纪律分批，勿追高",
           "engine": "deepseek"
         }
       ]
@@ -4588,7 +4588,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 64,
-        "avg_power": 56,
+        "avg_power": 54,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -4604,9 +4604,9 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 62,
-          "power": 50,
-          "reason": "标题以问句讨论辉达是否完蛋，FSD过关偏多但OpenAI动态不明，多空混杂",
+          "confidence": 60,
+          "power": 42,
+          "reason": "标题以疑问探讨辉达前景，FSD过关偏多但OpenAI风险并存，多空混杂",
           "advice": "观望为主，等待财报验证",
           "engine": "deepseek"
         },
@@ -4622,10 +4622,10 @@
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 58,
-          "reason": "NeoCloud危机偏空，OpenAI反击偏多，多Agent属技术话题，方向不明",
-          "advice": "控制仓位，关注云厂商动向",
+          "confidence": 62,
+          "power": 57,
+          "reason": "NeoCloud危机偏空与OpenAI反击偏多并存，属客观复盘讨论",
+          "advice": "控制仓位，关注云板块分化",
           "engine": "deepseek"
         },
         {
@@ -4640,10 +4640,10 @@
           "is_mock": false,
           "date_str": "12-13",
           "sentiment": "空头",
-          "confidence": 72,
-          "power": 62,
-          "reason": "聚焦Anthropic监管俘获与AI极权风险，主持人集体批判，风险警示明显",
-          "advice": "回避相关标的，警惕监管风险",
+          "confidence": 70,
+          "power": 63,
+          "reason": "聚焦Anthropic监管俘获与AI极权风险，警示意味浓厚，情绪偏空",
+          "advice": "警惕AI监管风险，谨慎追高",
           "engine": "deepseek"
         }
       ]
@@ -4668,8 +4668,8 @@
         "bull_count": 0,
         "bear_count": 0,
         "neutral_count": 3,
-        "avg_confidence": 69,
-        "avg_power": 49,
+        "avg_confidence": 62,
+        "avg_power": 52,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -4680,15 +4680,15 @@
           "published": "2026-12-19T07:00:15+00:00",
           "summary": "#ETF選擇權 #CBOE #選擇權入門 #期貨觀察室 #Shorts #元大投顧 #元大期貨",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCS1bMmw249R7R0wDjAmE6CA",
           "is_mock": false,
           "date_str": "12-19",
           "sentiment": "中性",
-          "confidence": 70,
-          "power": 48,
-          "reason": "ETF选择权入门教学，无多空观点，仅介绍工具",
-          "advice": "学习工具，暂不操作",
+          "confidence": 60,
+          "power": 49,
+          "reason": "内容为美债ETF选择权入门教学，属工具科普，无明确多空方向",
+          "advice": "先学习工具，勿盲目操作",
           "engine": "deepseek"
         },
         {
@@ -4698,15 +4698,15 @@
           "published": "2026-12-18T09:30:15+00:00",
           "summary": "00:12 『國安基金』規模 擴至1兆元成共識 台股有後盾?\n09:26 台股變大 護盤銀彈 先備妥 怕! 恐怖巧合 再發生\n16:07 破底翻三天漲4562(34847~39409)下週續漲？注意三點\n24:11景氣循環五階段 現在？怎判斷持股可抱著過年？\n\n富時指數調整 台股收黑k 爆逾兆的量 好？壞？『國安基金』規模擴至1兆元有共識 急備錢 只因『怕！恐怖巧合』再出現？ 怎判斷手中持股 是否可抱過年？《20261218元大看盤室》",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCS1bMmw249R7R0wDjAmE6CA",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "中性",
           "confidence": 65,
-          "power": 47,
-          "reason": "富时调整爆量收黑K，多空混杂；国安基金扩至1兆为护盘利多，但市场担忧巧合再现",
-          "advice": "控制仓位，观察量能与护盘",
+          "power": 49,
+          "reason": "台股收黑K爆量，国安全基金扩至1兆元，多空因素交织，偏复盘",
+          "advice": "观察量能与护盘，控制仓位",
           "engine": "deepseek"
         },
         {
@@ -4716,15 +4716,15 @@
           "published": "2026-12-17T12:00:19+00:00",
           "summary": "◎從單押個股到全球布局 資產金字塔建立專屬投資組合\n◎有錢人投資在想什麼? 分散風險兼顧現金流三關鍵\n◎投資組合如何配? 用鐵三角原則打造資產金字塔\n\n主持人 元大投顧董事長 胡睿涵/證券分析師\n來賓 元大證券副理 張瀚文\n\n【本公司與節目中列舉分析之個別有價證券無不當之財務利益關係，本節目資料僅供參考，投資人應獨立判斷，審慎評估並自負投資風險。】\n\n更多精彩節目：\nYoutube：【元大投顧財金頻道】\nhttps://www.yout",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCS1bMmw249R7R0wDjAmE6CA",
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 72,
-          "power": 52,
-          "reason": "高资产配置与分散风险教学，强调成长与现金流兼顾，无明确方向",
-          "advice": "参考配置，分散布局",
+          "confidence": 62,
+          "power": 58,
+          "reason": "高资产大戶资产配置与分散风险教学，属理财观念分享，无明确方向",
+          "advice": "参考分散配置，兼顾现金流",
           "engine": "deepseek"
         }
       ]
@@ -4747,11 +4747,11 @@
         "kol_sentiment": "空头阵营",
         "kol_color": "bear",
         "bull_count": 0,
-        "bear_count": 2,
-        "neutral_count": 1,
-        "avg_confidence": 77,
-        "avg_power": 71,
-        "battle_text": "0多 vs 2空 vs 1中性"
+        "bear_count": 3,
+        "neutral_count": 0,
+        "avg_confidence": 81,
+        "avg_power": 69,
+        "battle_text": "0多 vs 3空 vs 0中性"
       },
       "items": [
         {
@@ -4766,10 +4766,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "空头",
-          "confidence": 85,
-          "power": 72,
+          "confidence": 82,
+          "power": 73,
           "reason": "汇丰削减股东权益、恒指失守两万二、汽车股全线下跌，多重利空压制市场情绪",
-          "advice": "减仓避险，等待企稳信号",
+          "advice": "减仓观望，等待企稳信号",
           "engine": "deepseek"
         },
         {
@@ -4785,9 +4785,9 @@
           "date_str": "12-15",
           "sentiment": "空头",
           "confidence": 88,
-          "power": 83,
-          "reason": "发展商爆煲、银行撇账50%、商厦估值暴跌，地产金融风险蔓延",
-          "advice": "回避地产银行股，控制仓位",
+          "power": 73,
+          "reason": "发展商爆煲、银行撇账50%、商厦工厦估值暴跌，地产金融风险连锁扩散",
+          "advice": "回避地产银行，控制风险敞口",
           "engine": "deepseek"
         },
         {
@@ -4801,11 +4801,11 @@
           "source_channel_id": "UCpjqK881YGOy-5k1juphSiw",
           "is_mock": false,
           "date_str": "12-15",
-          "sentiment": "中性",
-          "confidence": 60,
-          "power": 58,
-          "reason": "复盘贾跃亭造车烧钱与融资争议，多空信息混杂，属客观叙事",
-          "advice": "观望为主，谨慎参与相关标的",
+          "sentiment": "空头",
+          "confidence": 75,
+          "power": 62,
+          "reason": "贾跃亭造车烧钱40亿美元仅交付20架，债务缠身仍融资，项目可信度存疑",
+          "advice": "谨慎看待相关概念，勿盲目跟风",
           "engine": "deepseek"
         }
       ]
@@ -4830,11 +4830,47 @@
         "bull_count": 1,
         "bear_count": 0,
         "neutral_count": 2,
-        "avg_confidence": 66,
-        "avg_power": 57,
+        "avg_confidence": 65,
+        "avg_power": 56,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
+        {
+          "title": "I Gave $1,000 to AI Agents and Let Them Invest It: Here’s How It Went",
+          "original_title": "I Gave $1,000 to AI Agents and Let Them Invest It: Here’s How It Went",
+          "link": "https://www.youtube.com/shorts/tpUb4WSC968",
+          "published": "2026-12-20T00:00:09+00:00",
+          "summary": "WSJ’s Gunjan Banerji describes her experience allowing a roster of AI agents with varying risk profiles to try to beat the market.\n\n#WSJ #AI #Trade",
+          "lang": "英文",
+          "source": "youtube_rss",
+          "source_channel_id": "UCK7tptUDHh-RYDsdxO1-5QQ",
+          "is_mock": false,
+          "date_str": "12-20",
+          "sentiment": "中性",
+          "confidence": 60,
+          "power": 50,
+          "reason": "AI代理投资实验属体验式报道，未给出明确市场方向或涨跌结论",
+          "advice": "观望为主，勿据此追涨杀跌",
+          "engine": "deepseek"
+        },
+        {
+          "title": "What JD Vance’s Rocky Reception at AmericaFest Reveals About the GOP",
+          "original_title": "What JD Vance’s Rocky Reception at AmericaFest Reveals About the GOP",
+          "link": "https://www.youtube.com/shorts/bxlEEFmz6Ps",
+          "published": "2026-12-19T23:41:05+00:00",
+          "summary": "Vice President JD Vance fired back at demonstrators who repeatedly interrupted his speech at Turning Point USA’s AmericaFest. WSJ’s Aaron Zitner reports from the scene. \n\n#WSJ #JDVance #TPUSA #GOP",
+          "lang": "英文",
+          "source": "youtube_rss",
+          "source_channel_id": "UCK7tptUDHh-RYDsdxO1-5QQ",
+          "is_mock": false,
+          "date_str": "12-19",
+          "sentiment": "中性",
+          "confidence": 65,
+          "power": 52,
+          "reason": "政治人物演讲遭抗议属政治新闻，与市场多空无直接关联",
+          "advice": "忽略该条，关注政策落地",
+          "engine": "deepseek"
+        },
         {
           "title": "The Biotech Company Bringing Magic Mushrooms to Big Pharma",
           "original_title": "The Biotech Company Bringing Magic Mushrooms to Big Pharma",
@@ -4848,45 +4884,9 @@
           "date_str": "12-18",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 70,
-          "reason": "FDA审议迷幻药疗法，行业备战首批商业化生产，新赛道打开增长空间",
-          "advice": "关注相关生物科技标的，逢低布局",
-          "engine": "deepseek"
-        },
-        {
-          "title": "What's Next for the AI Trade After a Rocky 2026",
-          "original_title": "What's Next for the AI Trade After a Rocky 2026",
-          "link": "https://www.youtube.com/shorts/grq6gdQ8Pfg",
-          "published": "2026-12-18T17:28:00+00:00",
-          "summary": "It’s been a blockbuster year for AI companies, but investors are skeptical about whether the boom can last. WSJ’s David Wainer explains what could determine the future of the AI trade. \n\n#WSJ #AI #Market #Stock",
-          "lang": "英文",
-          "source": "youtube_rss",
-          "source_channel_id": "UCK7tptUDHh-RYDsdxO1-5QQ",
-          "is_mock": false,
-          "date_str": "12-18",
-          "sentiment": "中性",
-          "confidence": 68,
-          "power": 45,
-          "reason": "AI板块年度表现亮眼但投资者质疑持续性，多空因素交织待验证",
-          "advice": "观望为主，等待业绩与估值信号",
-          "engine": "deepseek"
-        },
-        {
-          "title": "Howard Lutnick Gives Heated Senate Testimony on Nvidia and Chip Smuggling",
-          "original_title": "Howard Lutnick Gives Heated Senate Testimony on Nvidia and Chip Smuggling",
-          "link": "https://www.youtube.com/shorts/sCCu1HRWlSQ",
-          "published": "2026-12-17T23:02:41+00:00",
-          "summary": "The commerce secretary defended his role in the Trump administration’s export-control policy during a contentious Senate hearing. WSJ’s Gavin Bade reports from Capitol Hill.",
-          "lang": "英文",
-          "source": "youtube_rss",
-          "source_channel_id": "UCK7tptUDHh-RYDsdxO1-5QQ",
-          "is_mock": false,
-          "date_str": "12-17",
-          "sentiment": "中性",
-          "confidence": 60,
-          "power": 56,
-          "reason": "芯片出口管制听证会争议激烈，政策不确定性上升但未明确方向",
-          "advice": "关注政策落地，谨慎控制仓位",
+          "power": 67,
+          "reason": "FDA审议迷幻药疗法，行业备战首批商业化批次，利好生物科技板块",
+          "advice": "关注相关标的，逢低小仓布局",
           "engine": "deepseek"
         }
       ]
@@ -4912,7 +4912,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 60,
-        "avg_power": 48,
+        "avg_power": 47,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -4923,15 +4923,15 @@
           "published": "2026-12-19T00:04:59+00:00",
           "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does Am",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
           "is_mock": false,
           "date_str": "12-19",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 58,
-          "reason": "内容聚焦城市投资、奶茶出海与AI年度回顾，多空信息混杂且偏宏观叙事",
-          "advice": "观望为主，关注AI主题轮动",
+          "power": 49,
+          "reason": "内容聚焦城市投资、AI年度回顾与G20后美国可靠性讨论，多空信息混杂，缺乏明确方向",
+          "advice": "观望为主，关注宏观政策信号",
           "engine": "deepseek"
         },
         {
@@ -4941,15 +4941,15 @@
           "published": "2026-12-18T23:35:57+00:00",
           "summary": "\"Balance of Power: Late Edition\" focuses on the intersection of politics and global business. On today's show, Rep. French Hill (R) Arkansas, Former US Defense Secretary Mark Esper, Sen. Jim Justice (R) West Virginia, Ha",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 46,
-          "reason": "参议院周末加班属政治议程报道，未释放明确市场方向信号",
-          "advice": "跟踪政策进展，暂不调仓",
+          "power": 50,
+          "reason": "参议院周末加班属政治议程报道，涉及政治与全球商业交叉，未释放明确市场多空信号",
+          "advice": "保持中性仓位，跟踪政策进展",
           "engine": "deepseek"
         },
         {
@@ -4959,15 +4959,15 @@
           "published": "2026-12-18T23:35:28+00:00",
           "summary": "Republican Senator Jim Justice of West Virginia discusses where his party has lost touch with voters, the need for guardrails around artificial intelligence and the costs associated with new data centers. The former gove",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCIALMKvObZNtJ6AmdCLP7Lg",
           "is_mock": false,
           "date_str": "12-18",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 42,
-          "reason": "讨论选民脱节、AI监管护栏与数据中心成本，风险与机遇并存",
-          "advice": "关注AI监管动向，控制仓位",
+          "power": 43,
+          "reason": "讨论选民脱节、AI监管护栏与数据中心成本，风险与机遇并存，整体偏客观复盘",
+          "advice": "关注AI监管动向，谨慎布局",
           "engine": "deepseek"
         }
       ]
@@ -4992,8 +4992,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 64,
-        "avg_power": 55,
+        "avg_confidence": 65,
+        "avg_power": 54,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -5009,10 +5009,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 54,
+          "confidence": 62,
+          "power": 58,
           "reason": "特朗普否决法案引发与国会冲突，属政治风险事件，对市场影响有限",
-          "advice": "关注政治风险，暂不操作",
+          "advice": "关注政治风险，暂不调整仓位",
           "engine": "deepseek"
         },
         {
@@ -5027,10 +5027,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 47,
-          "reason": "重复内容，政治博弈事件，短期对金融市场影响中性",
-          "advice": "保持观望，关注后续进展",
+          "confidence": 62,
+          "power": 44,
+          "reason": "与上条内容重复，政治博弈事件，未直接指向经济或市场方向",
+          "advice": "保持观望，等待后续进展",
           "engine": "deepseek"
         },
         {
@@ -5046,9 +5046,9 @@
           "date_str": "12-17",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 64,
-          "reason": "警示依赖中国药企授权风险，1900亿美元交易或面临退出冲击",
-          "advice": "警惕医药板块风险，谨慎持仓",
+          "power": 62,
+          "reason": "警示依赖中国药企授权存在风险，190亿美元交易或面临撤出阵痛",
+          "advice": "警惕医药板块回调，控制仓位",
           "engine": "deepseek"
         }
       ]
@@ -5074,7 +5074,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 57,
-        "avg_power": 45,
+        "avg_power": 51,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -5091,9 +5091,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 43,
-          "reason": "节目为ETF嘉宾访谈，附大量免责声明，无明确多空观点",
-          "advice": "观望为主，勿据此决策",
+          "power": 46,
+          "reason": "节目为ETF嘉宾访谈，附免责声明，无明确多空观点",
+          "advice": "观望为主，留意嘉宾观点",
           "engine": "deepseek"
         },
         {
@@ -5109,9 +5109,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 45,
-          "reason": "轮证节目推介中芯、优必选认购证，属产品推广非方向判断",
-          "advice": "谨慎参考，控制杠杆风险",
+          "power": 51,
+          "reason": "牛熊证节目推介认购证，属产品推广非方向判断",
+          "advice": "谨慎参与，控制杠杆风险",
           "engine": "deepseek"
         },
         {
@@ -5127,9 +5127,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 55,
-          "power": 47,
-          "reason": "期权教学节目及订阅推广，未释放明确市场方向信号",
-          "advice": "学习为主，暂不操作",
+          "power": 57,
+          "reason": "期权教学节目及订阅推广，未释放明确多空信号",
+          "advice": "学习为主，勿盲目跟单",
           "engine": "deepseek"
         }
       ]
@@ -5155,7 +5155,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 63,
-        "avg_power": 60,
+        "avg_power": 53,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -5172,8 +5172,8 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 54,
-          "reason": "聚焦海外华人治安与种族歧视，属社会议题，无直接多空指向",
+          "power": 44,
+          "reason": "内容聚焦海外华人安全与种族歧视，属社会议题，无直接多空财经信号",
           "advice": "关注相关风险，暂不操作",
           "engine": "deepseek"
         },
@@ -5190,9 +5190,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 57,
-          "reason": "讨论香港教育、AI与人才政策，属政策访谈，无明确市场多空信号",
-          "advice": "观望政策落地，暂不操作",
+          "power": 50,
+          "reason": "讨论香港教育人才与AI议题，偏政策访谈，未释放明确市场多空信号",
+          "advice": "留意教育板块政策动向",
           "engine": "deepseek"
         },
         {
@@ -5208,9 +5208,9 @@
           "date_str": "12-16",
           "sentiment": "空头",
           "confidence": 72,
-          "power": 69,
-          "reason": "社论警示AI美企对华敌意与垄断风险，情绪偏空，利空科技板块",
-          "advice": "警惕科技股风险，控制仓位",
+          "power": 66,
+          "reason": "社论警示AI美企对华敌意与垄断风险，或加剧科技板块地缘不确定性",
+          "advice": "谨慎对待AI概念，控制仓位",
           "engine": "deepseek"
         }
       ]
@@ -5236,7 +5236,7 @@
         "bear_count": 1,
         "neutral_count": 2,
         "avg_confidence": 69,
-        "avg_power": 57,
+        "avg_power": 55,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -5253,9 +5253,9 @@
           "date_str": "12-16",
           "sentiment": "空头",
           "confidence": 80,
-          "power": 71,
-          "reason": "G7五大央行同步加息，全球利率普涨，银根收紧并警示三大风险",
-          "advice": "降低杠杆，控制仓位，关注利率风险",
+          "power": 69,
+          "reason": "G7五大央行同步加息，全球流动性收紧，利差与汇率风险上升，对资产估值构成压力",
+          "advice": "降低风险敞口，关注现金流资产",
           "engine": "deepseek"
         },
         {
@@ -5271,9 +5271,9 @@
           "date_str": "12-14",
           "sentiment": "中性",
           "confidence": 68,
-          "power": 54,
-          "reason": "出口创新高但新台币贬值，美元强势与央行两难，多空因素交织",
-          "advice": "关注美元与央行政策，暂不追高",
+          "power": 42,
+          "reason": "出口创新高但台币贬值，反映美元强势与央行政策两难，多空因素交织",
+          "advice": "关注汇率避险，分散币种配置",
           "engine": "deepseek"
         },
         {
@@ -5289,9 +5289,9 @@
           "date_str": "12-11",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 48,
-          "reason": "社会议题复盘，非财经行情内容，无明确多空指向",
-          "advice": "非投资标的，无需操作",
+          "power": 55,
+          "reason": "内容为美国亚裔社会结构复盘，非市场多空信号，仅属宏观社会议题",
+          "advice": "非交易信号，无需操作",
           "engine": "deepseek"
         }
       ]
@@ -5316,7 +5316,7 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 61,
+        "avg_confidence": 63,
         "avg_power": 56,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
@@ -5334,7 +5334,7 @@
           "date_str": "12-15",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 54,
+          "power": 43,
           "reason": "时政社会评论，讨论海外华人安全与集体主义，非财经多空信号",
           "advice": "非投资内容，无需操作",
           "engine": "deepseek"
@@ -5351,9 +5351,9 @@
           "is_mock": false,
           "date_str": "12-11",
           "sentiment": "空头",
-          "confidence": 65,
-          "power": 59,
-          "reason": "标题质疑英伟达CEO与AI泡沫地基，隐含对AI估值风险的警示",
+          "confidence": 72,
+          "power": 68,
+          "reason": "标题质疑英伟达CEO与AI泡沫地基，暗示AI估值风险",
           "advice": "警惕AI板块回调，控制仓位",
           "engine": "deepseek"
         },
@@ -5371,7 +5371,7 @@
           "sentiment": "中性",
           "confidence": 58,
           "power": 57,
-          "reason": "媒体行业历史复盘，属社会文化评论，无明确市场多空指向",
+          "reason": "媒体行业历史复盘，属社会文化评论，无直接市场多空指向",
           "advice": "非投资内容，无需操作",
           "engine": "deepseek"
         }
@@ -5398,7 +5398,7 @@
         "bear_count": 0,
         "neutral_count": 2,
         "avg_confidence": 62,
-        "avg_power": 56,
+        "avg_power": 59,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -5415,9 +5415,9 @@
           "date_str": "12-15",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 48,
-          "reason": "中美互动升温与俄乌分歧并存，地缘变量多空交织，属客观复盘",
-          "advice": "关注地缘进展，暂不追高",
+          "power": 56,
+          "reason": "中美互动升温与欧洲对俄强硬并存，地缘多空因素交织，属客观复盘",
+          "advice": "关注地缘变量，暂不追高",
           "engine": "deepseek"
         },
         {
@@ -5433,9 +5433,9 @@
           "date_str": "12-09",
           "sentiment": "多头",
           "confidence": 70,
-          "power": 67,
-          "reason": "展示军工实力并戳破对台军售泡沫，强化自主可控与国防预期",
-          "advice": "关注军工板块，逢低布局",
+          "power": 64,
+          "reason": "航展展示军工实力并戳破对台军售泡沫，强化自主可控与国防预期",
+          "advice": "关注军工主线，逢低布局",
           "engine": "deepseek"
         },
         {
@@ -5451,8 +5451,8 @@
           "date_str": "12-04",
           "sentiment": "中性",
           "confidence": 55,
-          "power": 54,
-          "reason": "仅聚焦航展无人机型号悬念，属装备科普，无明确多空指向",
+          "power": 57,
+          "reason": "仅讨论航展无人机型号悬念，属技术科普，无明确多空指向",
           "advice": "观望为主，等待信息明朗",
           "engine": "deepseek"
         }
@@ -5478,8 +5478,8 @@
         "bull_count": 0,
         "bear_count": 1,
         "neutral_count": 2,
-        "avg_confidence": 61,
-        "avg_power": 53,
+        "avg_confidence": 60,
+        "avg_power": 52,
         "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
@@ -5496,9 +5496,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 50,
-          "reason": "内容为国民党内部权力斗争与蓝白合后座力等政论复盘，多空混杂无明确方向",
-          "advice": "观望为主，关注政局演变",
+          "power": 47,
+          "reason": "内容为国民党内部权力斗争与蓝白合后座力等政论话题，多空混杂且无明确市场指向",
+          "advice": "关注政策走向，暂不操作",
           "engine": "deepseek"
         },
         {
@@ -5514,9 +5514,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 55,
-          "power": 48,
-          "reason": "观众问答延伸外劳议题，属政策讨论而非市场信号，缺乏多空指向",
-          "advice": "保持关注，暂不操作",
+          "power": 57,
+          "reason": "观众问答延伸外劳议题，属社会政策讨论，未释放明确多空信号",
+          "advice": "留意政策变化，保持观望",
           "engine": "deepseek"
         },
         {
@@ -5531,10 +5531,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "空头",
-          "confidence": 68,
-          "power": 61,
-          "reason": "国民党市议员涉诈领助理费被搜索声押，政治丑闻利空蓝营相关题材",
-          "advice": "规避相关标的，谨慎观望",
+          "confidence": 65,
+          "power": 54,
+          "reason": "国民党市议员涉诈领助理费被搜索声押，政治丑闻利空相关板块情绪",
+          "advice": "规避相关风险，谨慎观望",
           "engine": "deepseek"
         }
       ]
@@ -5559,8 +5559,8 @@
         "bull_count": 0,
         "bear_count": 0,
         "neutral_count": 3,
-        "avg_confidence": 60,
-        "avg_power": 51,
+        "avg_confidence": 61,
+        "avg_power": 46,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -5577,9 +5577,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 53,
-          "reason": "内容聚焦中东变局与中美关系，多空因素混杂，属地缘复盘",
-          "advice": "观望为主，关注地缘风险",
+          "power": 46,
+          "reason": "内容聚焦中东局势、中美关系与航空军工发展，多空因素交织，属客观地缘复盘",
+          "advice": "关注军工航空主题，控制仓位",
           "engine": "deepseek"
         },
         {
@@ -5595,9 +5595,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 50,
-          "reason": "讨论G20博弈与中美实力转移，客观复盘，无明确方向",
-          "advice": "保持中性，跟踪峰会信号",
+          "power": 48,
+          "reason": "讨论G20大国博弈与中美实力变化，未给出明确市场方向，偏宏观叙事",
+          "advice": "跟踪峰会信号，暂不追高",
           "engine": "deepseek"
         },
         {
@@ -5612,10 +5612,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 51,
-          "reason": "聚焦G20话语权与晶片竞争，多空交织，属分析性内容",
-          "advice": "关注芯片政策，谨慎布局",
+          "confidence": 63,
+          "power": 46,
+          "reason": "聚焦G20中美角力与晶片竞争，既谈限制出口风险也谈自主研发机遇",
+          "advice": "关注半导体国产替代主线",
           "engine": "deepseek"
         }
       ]
@@ -5641,7 +5641,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 59,
-        "avg_power": 51,
+        "avg_power": 48,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -5658,9 +5658,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 49,
-          "reason": "内容为珠海航展军备展示与歼35讨论，属军事政治话题，非直接财经多空信号",
-          "advice": "关注军工板块情绪，勿追高",
+          "power": 52,
+          "reason": "内容聚焦珠海航展军备展示与两岸舆论，属地缘政治复盘，无明确多空指向",
+          "advice": "观望为主，关注地缘风险",
           "engine": "deepseek"
         },
         {
@@ -5676,9 +5676,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 51,
-          "reason": "同主题长视频，聚焦航展军备与两岸局势，缺乏明确市场方向指引",
-          "advice": "观望为主，等待政策明朗",
+          "power": 42,
+          "reason": "同题长视频版，强调中国崛起与美霸权挑战，多空因素混杂难判方向",
+          "advice": "保持中性，留意政策信号",
           "engine": "deepseek"
         },
         {
@@ -5694,9 +5694,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 55,
-          "reason": "讨论蓝白合与一中立场，属岛内政治议题，对市场影响间接且不确定",
-          "advice": "保持谨慎，关注两岸政策变化",
+          "power": 50,
+          "reason": "讨论蓝白合与一中立场，属岛内政局解析，缺乏明确市场多空信号",
+          "advice": "暂不操作，跟踪选情变化",
           "engine": "deepseek"
         }
       ]
@@ -5721,8 +5721,8 @@
         "bull_count": 1,
         "bear_count": 0,
         "neutral_count": 2,
-        "avg_confidence": 63,
-        "avg_power": 52,
+        "avg_confidence": 64,
+        "avg_power": 57,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -5738,9 +5738,9 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 62,
-          "power": 48,
-          "reason": "中美元首就日朝问题交换意见，属地缘政治动态，未直接指向市场多空",
+          "confidence": 60,
+          "power": 57,
+          "reason": "中美元首就日本及朝鲜半岛交换意见，属地缘政治动态，对市场影响间接",
           "advice": "关注地缘风险，暂不操作",
           "engine": "deepseek"
         },
@@ -5756,10 +5756,10 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "多头",
-          "confidence": 68,
+          "confidence": 70,
           "power": 67,
-          "reason": "厦金大桥进度刷新，两岸基建推进释放合作信号，利好区域经济预期",
-          "advice": "关注两岸基建相关标的",
+          "reason": "厦金大桥主线桥进度刷新，基建推进利好两岸互联互通与经济预期",
+          "advice": "关注基建产业链，逢低布局",
           "engine": "deepseek"
         },
         {
@@ -5774,9 +5774,9 @@
           "is_mock": false,
           "date_str": "12-17",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 43,
-          "reason": "美方表态不支持台独倾向，属政治表态，对市场影响偏中性",
+          "confidence": 62,
+          "power": 48,
+          "reason": "美方表态不支持台领导人举动，属政治表态，多空影响有限",
           "advice": "观望为主，留意政策变化",
           "engine": "deepseek"
         }
@@ -5802,8 +5802,8 @@
         "bull_count": 0,
         "bear_count": 0,
         "neutral_count": 3,
-        "avg_confidence": 58,
-        "avg_power": 57,
+        "avg_confidence": 60,
+        "avg_power": 54,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -5820,9 +5820,9 @@
           "date_str": "12-11",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 58,
-          "reason": "内容为外籍人士回欧后保留中国习惯的文化访谈，无明确多空指向",
-          "advice": "文化内容，不构成交易信号",
+          "power": 53,
+          "reason": "内容为外籍人士回国后保留中国习惯的文化访谈，无明确多空指向",
+          "advice": "文化类内容，不构成交易信号",
           "engine": "deepseek"
         },
         {
@@ -5838,9 +5838,9 @@
           "date_str": "09-27",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 57,
-          "reason": "调侃中国充电便利与海外焦虑，属生活体验分享，无市场多空含义",
-          "advice": "非财经内容，无需操作",
+          "power": 51,
+          "reason": "吐槽国外充电不便，侧面反映中国生活便利，但无市场多空含义",
+          "advice": "仅作生活观察，勿据此操作",
           "engine": "deepseek"
         },
         {
@@ -5855,10 +5855,10 @@
           "is_mock": false,
           "date_str": "09-20",
           "sentiment": "中性",
-          "confidence": 57,
-          "power": 57,
-          "reason": "巴黎穿中国外卖制服的社会实验，属文化趣味内容，无多空因子",
-          "advice": "娱乐向内容，忽略即可",
+          "confidence": 62,
+          "power": 58,
+          "reason": "穿中国外卖服在巴黎引发关注，属文化传播话题，无财经多空因子",
+          "advice": "娱乐向内容，不构成投资建议",
           "engine": "deepseek"
         }
       ]
@@ -5883,8 +5883,8 @@
         "bull_count": 3,
         "bear_count": 0,
         "neutral_count": 0,
-        "avg_confidence": 72,
-        "avg_power": 67,
+        "avg_confidence": 70,
+        "avg_power": 66,
         "battle_text": "3多 vs 0空 vs 0中性"
       },
       "items": [
@@ -5901,9 +5901,9 @@
           "date_str": "12-12",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 71,
-          "reason": "展示中国飞行汽车与载客飞行器进展，凸显低空经济与航空制造实力",
-          "advice": "关注低空经济主题，逢低布局",
+          "power": 70,
+          "reason": "标题以中国飞行汽车已落地对比特斯拉，凸显产业领先与商业化进展",
+          "advice": "关注低空经济产业链机会",
           "engine": "deepseek"
         },
         {
@@ -5918,10 +5918,10 @@
           "is_mock": false,
           "date_str": "12-11",
           "sentiment": "多头",
-          "confidence": 75,
-          "power": 73,
-          "reason": "电力展呈现智能电网、储能与AI数据中心创新，反映能源基建扩张",
-          "advice": "跟踪电网储能龙头，分批配置",
+          "confidence": 70,
+          "power": 63,
+          "reason": "强调中国电力产业规模与智能电网、储能、AI数据中心创新，利好基建能源",
+          "advice": "逢低布局电力设备与储能",
           "engine": "deepseek"
         },
         {
@@ -5936,10 +5936,10 @@
           "is_mock": false,
           "date_str": "12-05",
           "sentiment": "多头",
-          "confidence": 70,
-          "power": 59,
-          "reason": "广州车展展示电动车与前沿科技，体现中国汽车产业高速增长",
-          "advice": "关注新能源车产业链，逢回调买入",
+          "confidence": 68,
+          "power": 65,
+          "reason": "广州车展展示电动车与前沿科技，体现中国车企高速迭代与消费升级",
+          "advice": "关注新能源车龙头回调机会",
           "engine": "deepseek"
         }
       ]
@@ -5965,7 +5965,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 60,
-        "avg_power": 45,
+        "avg_power": 44,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -5976,15 +5976,15 @@
           "published": "2026-12-14T12:15:06+00:00",
           "summary": "How did China become the most influential foreign power in Africa despite the West pledging four times as much money? For decades, the United States and Europe poured hundreds of billions of dollars into foreign aid. Mea",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCxEQsjgRRfGWiJJu_PDygxw",
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 42,
-          "reason": "内容为中美在非洲影响力的地缘对比复盘，未直接指向具体资产多空",
-          "advice": "关注地缘主题，暂不追高",
+          "power": 48,
+          "reason": "内容为中美在非洲影响力对比的时政复盘，未直接指向具体资产或市场方向",
+          "advice": "关注地缘主题，勿据此交易",
           "engine": "deepseek"
         },
         {
@@ -5994,15 +5994,15 @@
           "published": "2026-12-13T15:20:08+00:00",
           "summary": "Check out Kalshi here: https://kalshi.com/r/LTG get a FREE $55 when you trade $25\n\nJoin me for another episode of Let's Talk Geopolitics as we break down the latest developments surrounding Nvidia, Jensen Huang, and the ",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCxEQsjgRRfGWiJJu_PDygxw",
           "is_mock": false,
           "date_str": "12-13",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 46,
-          "reason": "讨论美国AI竞争与英伟达，属行业叙事分析，多空信号不明确",
-          "advice": "跟踪AI龙头，等待回调布局",
+          "power": 43,
+          "reason": "讨论美国AI竞争与英伟达话题，属行业观察，多空指向不明确",
+          "advice": "观望为主，等待业绩验证",
           "engine": "deepseek"
         },
         {
@@ -6012,14 +6012,14 @@
           "published": "2026-12-11T12:30:40+00:00",
           "summary": "Economist Richard Wolff joins me to discuss the growing wealth inequality in America, the failures of American capitalism, and why younger generations are increasingly embracing socialism. We explore how China transforme",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCxEQsjgRRfGWiJJu_PDygxw",
           "is_mock": false,
           "date_str": "12-11",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 49,
-          "reason": "学者批评美国资本主义并看好中国，属宏观观点，缺乏交易信号",
+          "power": 42,
+          "reason": "经济学家批评美国贫富分化并看好中国，属宏观观点，缺乏可交易信号",
           "advice": "作为宏观参考，控制仓位",
           "engine": "deepseek"
         }
@@ -6040,14 +6040,14 @@
         "active": true
       },
       "aggregate": {
-        "kol_sentiment": "均衡拉锯",
-        "kol_color": "neutral",
+        "kol_sentiment": "轻度偏空",
+        "kol_color": "bear",
         "bull_count": 0,
-        "bear_count": 0,
-        "neutral_count": 3,
+        "bear_count": 1,
+        "neutral_count": 2,
         "avg_confidence": 60,
-        "avg_power": 51,
-        "battle_text": "0多 vs 0空 vs 3中性"
+        "avg_power": 50,
+        "battle_text": "0多 vs 1空 vs 2中性"
       },
       "items": [
         {
@@ -6063,9 +6063,9 @@
           "date_str": "12-12",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 52,
-          "reason": "借试驾比亚迪腾势D9改变对中国车看法，属体验式叙事，多空指向不明",
-          "advice": "关注中国车企出海进展",
+          "power": 42,
+          "reason": "借比亚迪腾势D9体验谈中国车被禁，属舆论辨析，无明确多空指向",
+          "advice": "关注事件进展，暂不操作",
           "engine": "deepseek"
         },
         {
@@ -6079,11 +6079,11 @@
           "source_channel_id": "UC6Bl8MTbW9M9MQoPhxbarpw",
           "is_mock": false,
           "date_str": "12-10",
-          "sentiment": "中性",
+          "sentiment": "空头",
           "confidence": 58,
-          "power": 50,
-          "reason": "批评美国对华间谍指控双重标准，属舆论辨析，非直接市场多空信号",
-          "advice": "留意中美科技摩擦风险",
+          "power": 51,
+          "reason": "批评美方对华间谍指控与CIA介入，属地缘风险叙事，情绪偏空",
+          "advice": "警惕地缘风险，控制仓位",
           "engine": "deepseek"
         },
         {
@@ -6099,9 +6099,9 @@
           "date_str": "12-05",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 53,
-          "reason": "讨论中美AI发展路径差异，观点性内容，未给出明确市场方向",
-          "advice": "跟踪AI监管与产业政策",
+          "power": 58,
+          "reason": "讨论中美AI路线差异，属观点辨析，未给出明确市场多空信号",
+          "advice": "跟踪AI政策，观望为主",
           "engine": "deepseek"
         }
       ]
@@ -6127,7 +6127,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 60,
-        "avg_power": 50,
+        "avg_power": 53,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -6144,8 +6144,8 @@
           "date_str": "12-11",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 47,
-          "reason": "贵阳美食街旅行纪实，无财经或市场信息，仅展示风土人情",
+          "power": 45,
+          "reason": "内容为贵阳美食街旅行纪实，无财经多空信息",
           "advice": "非财经内容，无需操作",
           "engine": "deepseek"
         },
@@ -6162,8 +6162,8 @@
           "date_str": "11-11",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 55,
-          "reason": "猴子袭击的旅行趣事，属个人经历分享，不涉及投资信号",
+          "power": 57,
+          "reason": "记录猴子袭击的旅行趣事，与市场走势无关",
           "advice": "非财经内容，无需操作",
           "engine": "deepseek"
         },
@@ -6180,8 +6180,8 @@
           "date_str": "11-08",
           "sentiment": "中性",
           "confidence": 62,
-          "power": 48,
-          "reason": "探讨外国人在华生活感受，属社会观察，无多空市场指向",
+          "power": 58,
+          "reason": "探讨外国人在华生活感受，属人文观察非投资信号",
           "advice": "非财经内容，无需操作",
           "engine": "deepseek"
         }
@@ -6207,8 +6207,8 @@
         "bull_count": 1,
         "bear_count": 0,
         "neutral_count": 2,
-        "avg_confidence": 62,
-        "avg_power": 55,
+        "avg_confidence": 63,
+        "avg_power": 51,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -6224,10 +6224,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "中性",
-          "confidence": 60,
-          "power": 55,
-          "reason": "讨论G20定位与美国角色，属地缘政治评论，未涉及具体市场多空因子",
-          "advice": "关注政策表态，暂不操作",
+          "confidence": 62,
+          "power": 52,
+          "reason": "批评美国对G20的叙事，属地缘政治评论，无直接市场多空指向",
+          "advice": "关注地缘情绪，暂不操作",
           "engine": "deepseek"
         },
         {
@@ -6242,10 +6242,10 @@
           "is_mock": false,
           "date_str": "12-15",
           "sentiment": "中性",
-          "confidence": 58,
-          "power": 44,
-          "reason": "客观分析中国网络安全与防火墙机制，无明确利好利空指向",
-          "advice": "观察科技板块，保持观望",
+          "confidence": 60,
+          "power": 42,
+          "reason": "客观复盘中国网络安全与防火墙成效，多空混杂，非投资信号",
+          "advice": "仅作背景参考，观望为主",
           "engine": "deepseek"
         },
         {
@@ -6261,9 +6261,9 @@
           "date_str": "12-10",
           "sentiment": "多头",
           "confidence": 68,
-          "power": 66,
-          "reason": "强调中澳合作积极信号，改善双边关系预期，利于相关贸易与情绪",
-          "advice": "关注澳中贸易链，逢低布局",
+          "power": 59,
+          "reason": "强调澳中合作正面案例，释放关系缓和信号，利于风险偏好",
+          "advice": "关注相关板块，逢低轻仓",
           "engine": "deepseek"
         }
       ]
@@ -6289,7 +6289,7 @@
         "bear_count": 0,
         "neutral_count": 3,
         "avg_confidence": 57,
-        "avg_power": 47,
+        "avg_power": 55,
         "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
@@ -6306,9 +6306,9 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 46,
-          "reason": "标题仅提马斯克放狠话涉及芯片制造，未明确多空方向，属话题性内容",
-          "advice": "观望为主，等待实质信息",
+          "power": 52,
+          "reason": "马斯克放话芯片制造属科技话题，未明确多空方向，仅引发关注",
+          "advice": "观望为主，跟踪产业动态",
           "engine": "deepseek"
         },
         {
@@ -6324,9 +6324,9 @@
           "date_str": "12-15",
           "sentiment": "中性",
           "confidence": 55,
-          "power": 54,
-          "reason": "水泥研究属科普话题，与资本市场多空无直接关联",
-          "advice": "无操作建议，仅作科普",
+          "power": 56,
+          "reason": "水泥研究属科普内容，无明确市场多空信号，信息价值有限",
+          "advice": "无需操作，仅作知识了解",
           "engine": "deepseek"
         },
         {
@@ -6342,9 +6342,9 @@
           "date_str": "12-08",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 42,
-          "reason": "GTA6民间移植属游戏行业话题，未涉及明确利好或利空信号",
-          "advice": "关注游戏板块，暂不操作",
+          "power": 57,
+          "reason": "GTA6民间移植属游戏行业话题，未涉及明确利好或风险信号",
+          "advice": "保持观望，关注游戏板块",
           "engine": "deepseek"
         }
       ]
@@ -6369,8 +6369,8 @@
         "bull_count": 1,
         "bear_count": 2,
         "neutral_count": 0,
-        "avg_confidence": 70,
-        "avg_power": 65,
+        "avg_confidence": 68,
+        "avg_power": 61,
         "battle_text": "1多 vs 2空 vs 0中性"
       },
       "items": [
@@ -6381,15 +6381,15 @@
           "published": "2026-12-14T12:00:39+00:00",
           "summary": "过去二十年，附加在钢琴身上的东西实在太多了。它曾经是一套新房装修时的门面，是一张通往重点学校的门票，也是一代父母盼着阶层跃升的寄托。\n----------------------------------------------------------------------------- \n🔔最有趣的互联网商业观察，最实用的消费市场洞见。\n\n这里是IC实验室，点击下方订阅 ↓↓\nhttps://www.youtube.com/chann",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJ1zX4FZA15dwE2olLAO3-w",
           "is_mock": false,
           "date_str": "12-14",
           "sentiment": "空头",
-          "confidence": 70,
-          "power": 66,
-          "reason": "钢琴被中产抛弃，反映消费降级与教育投资退潮，需求端走弱",
-          "advice": "回避相关消费标的，谨慎观望",
+          "confidence": 68,
+          "power": 57,
+          "reason": "钢琴被中产抛弃，反映消费降级与教育投资退潮，需求萎缩",
+          "advice": "回避相关消费股，观望为主",
           "engine": "deepseek"
         },
         {
@@ -6399,15 +6399,15 @@
           "published": "2026-12-12T03:42:42+00:00",
           "summary": "11月纯电渗透率首破50%，都在做纯电大型SUV，谁拿到了大结果？\n----------------------------------------------------------------------------- \n🔔最有趣的互联网商业观察，最实用的消费市场洞见。\n\n这里是IC实验室，点击下方订阅 ↓↓\nhttps://www.youtube.com/channel/UCJ1zX4FZA15dwE2olLAO3-w\n\n微博/B",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJ1zX4FZA15dwE2olLAO3-w",
           "is_mock": false,
           "date_str": "12-12",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 68,
-          "reason": "纯电渗透率首破50%，大型SUV赛道放量，产业趋势向上",
-          "advice": "关注龙头车企，逢回调布局",
+          "power": 69,
+          "reason": "纯电渗透率首破50%，大车赛道放量增长，产业趋势明确",
+          "advice": "关注龙头车企，逢低布局",
           "engine": "deepseek"
         },
         {
@@ -6417,15 +6417,15 @@
           "published": "2026-12-07T12:00:34+00:00",
           "summary": "在时代的浪潮面前，我们不禁要问一个老生常谈的问题：爱奇艺会倒闭吗？\n----------------------------------------------------------------------------- \n🔔最有趣的互联网商业观察，最实用的消费市场洞见。\n\n这里是IC实验室，点击下方订阅 ↓↓\nhttps://www.youtube.com/channel/UCJ1zX4FZA15dwE2olLAO3-w\n\n微博/B",
           "lang": "中文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCJ1zX4FZA15dwE2olLAO3-w",
           "is_mock": false,
           "date_str": "12-07",
           "sentiment": "空头",
-          "confidence": 68,
-          "power": 63,
-          "reason": "AI冲击内容平台，爱奇艺面临被替代与倒闭风险，估值承压",
-          "advice": "减持传媒股，警惕AI替代风险",
+          "confidence": 65,
+          "power": 58,
+          "reason": "AI冲击长视频平台，爱奇艺面临替代风险与生存质疑",
+          "advice": "警惕传媒股，控制仓位",
           "engine": "deepseek"
         }
       ]
@@ -6451,7 +6451,7 @@
         "bear_count": 0,
         "neutral_count": 2,
         "avg_confidence": 68,
-        "avg_power": 60,
+        "avg_power": 57,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -6462,14 +6462,14 @@
           "published": "2026-12-19T07:00:07+00:00",
           "summary": "CGTN Documentary presents \"The New Wave,\" the second episode of Within the Turning Tide, a three-episode series capturing the wisdom, courage and resilience of people riding the wave of change. An e-bike entrepreneur thr",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCgrNz-aDmcr2uuto8_DL2jg",
           "is_mock": false,
           "date_str": "12-19",
           "sentiment": "中性",
           "confidence": 60,
-          "power": 56,
-          "reason": "纪录片讲述创业者韧性，属人文叙事，无直接市场多空指向",
+          "power": 42,
+          "reason": "纪录片聚焦变革中人物韧性，属文化叙事，无明确市场多空指向",
           "advice": "信息中性，暂不据此操作",
           "engine": "deepseek"
         },
@@ -6480,15 +6480,15 @@
           "published": "2026-12-19T06:47:35+00:00",
           "summary": "China has made a major energy breakthrough as China Petroleum & Chemical Corporation (Sinopec) recently announced the discovery of the first 100-million-tonne-class shale oilfield in the Sichuan Basin.\n\nLocated in Chongq",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCgrNz-aDmcr2uuto8_DL2jg",
           "is_mock": false,
           "date_str": "12-19",
           "sentiment": "多头",
           "confidence": 80,
-          "power": 73,
-          "reason": "发现亿吨级页岩油田，能源突破利好油气产业链与供应安全",
-          "advice": "关注油气勘探链逢低布局",
+          "power": 76,
+          "reason": "发现亿吨级页岩油田，能源供给突破利好油气产业链与能源安全",
+          "advice": "关注油气勘探开采链机会",
           "engine": "deepseek"
         },
         {
@@ -6498,15 +6498,15 @@
           "published": "2026-12-19T06:03:19+00:00",
           "summary": "China and the US have taken a series of steps recently to stabilize economic and trade ties, including targeted tariff cuts and new mechanisms for cooperation. Yet uncertainty over future tariffs and investment restricti",
           "lang": "英文",
-          "source": "youtube_rss",
+          "source": "verified_cache",
           "source_channel_id": "UCgrNz-aDmcr2uuto8_DL2jg",
           "is_mock": false,
           "date_str": "12-19",
           "sentiment": "中性",
           "confidence": 65,
-          "power": 52,
-          "reason": "贸易休战带来关税下调利好，但未来不确定性与投资限制并存",
-          "advice": "保持观望，跟踪关税细则",
+          "power": 54,
+          "reason": "贸易休战带来关税下调利好，但未来关税与投资限制仍存不确定性",
+          "advice": "观望为主，跟踪关税细则",
           "engine": "deepseek"
         }
       ]
@@ -6528,12 +6528,12 @@
       "aggregate": {
         "kol_sentiment": "均衡拉锯",
         "kol_color": "neutral",
-        "bull_count": 1,
-        "bear_count": 1,
-        "neutral_count": 1,
-        "avg_confidence": 65,
-        "avg_power": 60,
-        "battle_text": "1多 vs 1空 vs 1中性"
+        "bull_count": 0,
+        "bear_count": 0,
+        "neutral_count": 3,
+        "avg_confidence": 63,
+        "avg_power": 49,
+        "battle_text": "0多 vs 0空 vs 3中性"
       },
       "items": [
         {
@@ -6550,7 +6550,7 @@
           "sentiment": "中性",
           "confidence": 60,
           "power": 50,
-          "reason": "文化活动报道，无直接经济或市场信息，对行情影响有限",
+          "reason": "文化活动报道，无经济与市场信息，对行情无直接影响",
           "advice": "与投资无关，无需操作",
           "engine": "deepseek"
         },
@@ -6565,11 +6565,11 @@
           "source_channel_id": "UCcLK3j-XWdGBnt5bR9NJHaQ",
           "is_mock": false,
           "date_str": "12-17",
-          "sentiment": "空头",
-          "confidence": 65,
-          "power": 63,
-          "reason": "地震灾害及物资保障新闻，属风险事件，可能扰动区域情绪",
-          "advice": "关注灾后重建相关板块",
+          "sentiment": "中性",
+          "confidence": 62,
+          "power": 54,
+          "reason": "地震灾害及救灾进展，属社会新闻，未涉及市场变量",
+          "advice": "关注灾后重建相关主题即可",
           "engine": "deepseek"
         },
         {
@@ -6583,11 +6583,11 @@
           "source_channel_id": "UCcLK3j-XWdGBnt5bR9NJHaQ",
           "is_mock": false,
           "date_str": "12-17",
-          "sentiment": "多头",
-          "confidence": 70,
-          "power": 69,
-          "reason": "G20中国方案与中美元首会晤释放合作信号，利于外部环境稳定",
-          "advice": "关注外贸与出口链机会",
+          "sentiment": "中性",
+          "confidence": 68,
+          "power": 43,
+          "reason": "G20中国方案与中美关系定位偏积极，但属宏观外交复盘，多空信号混杂",
+          "advice": "跟踪政策落地，暂不追高",
           "engine": "deepseek"
         }
       ]
@@ -6612,8 +6612,8 @@
         "bull_count": 2,
         "bear_count": 0,
         "neutral_count": 1,
-        "avg_confidence": 65,
-        "avg_power": 60,
+        "avg_confidence": 66,
+        "avg_power": 61,
         "battle_text": "2多 vs 0空 vs 1中性"
       },
       "items": [
@@ -6631,7 +6631,7 @@
           "sentiment": "中性",
           "confidence": 60,
           "power": 55,
-          "reason": "内容为长征精神与青年传承的人文叙事，无直接经济或市场多空信息",
+          "reason": "内容为长征精神青年传承的人文叙事，无直接经济或市场多空信息",
           "advice": "非投资类内容，无需操作",
           "engine": "deepseek"
         },
@@ -6647,10 +6647,10 @@
           "is_mock": false,
           "date_str": "12-16",
           "sentiment": "多头",
-          "confidence": 65,
-          "power": 57,
-          "reason": "马斯克纠正中国依赖煤炭的认知，隐含对中国能源转型与电力供给的正面评价",
-          "advice": "关注新能源与电力板块机会",
+          "confidence": 68,
+          "power": 67,
+          "reason": "马斯克纠正中国依赖煤炭的认知，隐含对中国新能源转型的正面认可",
+          "advice": "关注新能源产业链逢低布局",
           "engine": "deepseek"
         },
         {
@@ -6666,9 +6666,9 @@
           "date_str": "12-16",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 69,
-          "reason": "聚焦扩内需、就业优先与收入增长，政策预期偏积极，利好消费与内需板块",
-          "advice": "逢低布局内需消费，控制仓位",
+          "power": 61,
+          "reason": "聚焦扩内需、就业优先与国民补贴，政策托底信号偏积极",
+          "advice": "关注消费与就业受益板块",
           "engine": "deepseek"
         }
       ]
@@ -6694,7 +6694,7 @@
         "bear_count": 0,
         "neutral_count": 2,
         "avg_confidence": 65,
-        "avg_power": 55,
+        "avg_power": 54,
         "battle_text": "1多 vs 0空 vs 2中性"
       },
       "items": [
@@ -6711,9 +6711,9 @@
           "date_str": "12-17",
           "sentiment": "多头",
           "confidence": 72,
-          "power": 61,
-          "reason": "中美贸易休战有望延长、芯片出口扩大，利好出口链与科技板块",
-          "advice": "关注外贸科技，逢低布局",
+          "power": 64,
+          "reason": "中美贸易休战有望延长、芯片出口扩大，利好风险偏好与出口链",
+          "advice": "关注外贸芯片链，逢低布局",
           "engine": "deepseek"
         },
         {
@@ -6729,9 +6729,9 @@
           "date_str": "12-17",
           "sentiment": "中性",
           "confidence": 65,
-          "power": 50,
-          "reason": "峰会收官释放稳定信号但无实质突破，属客观复盘",
-          "advice": "观望为主，等待政策落地",
+          "power": 53,
+          "reason": "峰会收官释放稳定信号，但属外交复盘，缺乏直接市场催化",
+          "advice": "观望为主，跟踪后续政策",
           "engine": "deepseek"
         },
         {
@@ -6747,7 +6747,7 @@
           "date_str": "12-16",
           "sentiment": "中性",
           "confidence": 58,
-          "power": 54,
+          "power": 46,
           "reason": "中药标准获德国药典收录属行业利好，但个股影响有限",
           "advice": "关注中药板块，轻仓参与",
           "engine": "deepseek"
